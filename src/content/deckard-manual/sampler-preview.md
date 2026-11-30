@@ -347,6 +347,8 @@ envelope, large, with the same lines. The pads still play the sounds.
 ### Slicing
 
 On **SLICE**, in **Manual**, an empty pad pressed while the sample plays drops a slice
-at the playhead. With <kbd>SHIFT</kbd> held, the display buttons are **KEY SHIFT**,
-**RE-ROLL** (in **Random**), **BANK** (the pads' next sixteen slices) and **KEEP** (in
-**Find** and **Random**).
+at the exact playhead frame. The pad's pressure and release do not add more markers.
+Press <kbd>STOP</kbd> to end the chopping pass and silence the sample; the markers you
+already made stay in place. With <kbd>SHIFT</kbd> held, the display buttons are
+**KEY SHIFT**, **RE-ROLL** (in **Random**), **BANK** (the pads' next sixteen slices) and
+**KEEP** (in **Find** and **Random**).
