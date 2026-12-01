@@ -55,9 +55,9 @@ CV output.
 </figure>
 
 1. Open the LFO panel with the circle-and-sine button in the header.
-2. In its **CV** section, click **+ Add CV**. The new route takes the first LFO and the
-   first free CV only channel. **+ Add CV** is greyed out when there are no LFOs or no
-   free CV only channels.
+2. Scroll down the panel to its **CV** section and click **+ Add CV**. The new route
+   takes the first LFO and the first free CV only channel. **+ Add CV** is greyed out
+   when there are no LFOs or no free CV only channels.
 3. Set its **Source**, its **Out** and its range.
 
 | Part | What it is |

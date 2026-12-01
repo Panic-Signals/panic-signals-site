@@ -41,7 +41,9 @@ than from where the route has moved it.
    Curve. A **Pitch** route also has a **Range**, from 1 to 48 semitones.
 
 **ROUTES**, at the right of the MOD tab, lists all of the sound's routes in one place.
-On the MK3, <kbd>SHIFT</kbd> + <kbd>SOLO</kbd> lists every route in the project: see
+Every route in the project is listed, and can be made and changed, in
+[the matrix on the LFOs page](#the-matrix-on-the-lfos-page). On the MK3,
+<kbd>SHIFT</kbd> + <kbd>SOLO</kbd> shows the same list: see
 [The mod matrix page](/software/deckard/manual/maschine-mk3#the-mod-matrix-page).
 
 > **Note:** Pressure, Slide and Pitch drive the whole sound, not each voice. Pressure
@@ -50,13 +52,20 @@ On the MK3, <kbd>SHIFT</kbd> + <kbd>SOLO</kbd> lists every route in the project:
 ## LFOs and envelopes
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/lfos.png" alt="The LFO panel, with a list of LFOs, the focused LFO's shape and settings, and the MIDI CC section." loading="lazy" />
-  <figcaption>The LFO panel.</figcaption>
+  <img src="/manual/screenshots/lfos.png" alt="The LFOs page. The top half is the LFO panel: a list with LFO 1 and LFO 2, LFO 1's stepped triangle wave with a vertical playhead line and a dot in the middle, and its settings. The bottom half is the mod matrix, with three routes in rows: LFO 1 to a Filter's Cutoff, LFO 2 to a Sampler's Tune, and Pressure to a Sampler's Pan." loading="lazy" />
+  <figcaption>The LFOs page: the LFO panel on top, the mod matrix underneath.</figcaption>
 </figure>
 
-Open the LFO panel with the circle-and-sine button in the header. A project has up to
-16 LFOs, one per pad, shared by all its sounds. **+ Add LFO** makes one, and
-right-clicking an LFO's name removes it. On the MK3 they're on
+Open the LFOs page with the circle-and-sine button in the header. Its top half is the
+LFO panel, and its bottom half is
+[the mod matrix](#the-matrix-on-the-lfos-page).
+
+- Scroll over the top half to reach the panel's **MIDI CC** and **CV** sections.
+- Drag the bar between the halves to give one of them more room. Double-click it to
+  split the page in half again.
+
+A project has up to 16 LFOs, one per pad, shared by all its sounds. **+ Add LFO** makes
+one, and right-clicking an LFO's name removes it. On the MK3 they're on
 [the LFO page](/software/deckard/manual/maschine-mk3#the-lfo-page).
 
 ### LFO mode
@@ -74,6 +83,18 @@ right-clicking an LFO's name removes it. On the MK3 they're on
 | **Fade in** | Time for the LFO to reach full level after it restarts. Shown once a Trigger is set. |
 | **M** | Mutes it. A muted LFO moves nothing. |
 
+### The playhead
+
+An LFO's picture has a **playhead**: a line down the middle, with a dot where it crosses
+the wave. The dot is what the LFO is sending now. The wave travels from right to left
+through the playhead at the LFO's own rate, so the left half is what the LFO has just
+done and the right half is what comes next.
+
+With **Quantize** on, each step reaches the playhead when you hear the knob jump. A slow
+LFO crawls and a fast one races. The MK3's LFO page shows the same playhead.
+
+An envelope's picture has no playhead: it shows the ADSR shape.
+
 ### Envelope mode
 
 Switch an LFO's **Mode** to Envelope and it becomes an ADSR envelope, shown as **ENV n**.
@@ -88,10 +109,36 @@ The notes of its **Trigger** sound play it, from patterns and live.
 Each slot keeps its LFO and envelope settings separately, so you can switch back and
 forth.
 
+## The matrix on the LFOs page
+
+The bottom half of the LFOs page lists every route in the project, one per row. You can
+make and change routes here without opening each sound's MOD tab.
+
+1. Select the sound you want to modulate. It needs an instrument or an effect: without
+   one, **+ Add route** is greyed out.
+2. Click **+ Add route**. The new route goes from the LFO shown in the panel (or from
+   Pressure, when the project has no LFO) to the sound's first knob that has no route
+   yet.
+3. Change the row to what you want:
+
+| Column | What it sets |
+| --- | --- |
+| **Sound** | The sound the route belongs to. Choose another sound to move the route there. |
+| **Source** | Pressure, Slide, Pitch, or one of the project's LFOs and envelopes. |
+| **Module** | Which module in the sound's chain. |
+| **Parameter** | Which of that module's knobs. |
+| **Mode**, **Low**, **High**, **Curve** | As in [The mod matrix](#the-mod-matrix). Drag Low, High and Curve, or click one to type a value. |
+| **×** | Removes the route. |
+
+These are the same routes as in the Assignment area's MOD tab and on the MK3's mod
+matrix page, so a change in one place shows in the others.
+
+> **Note:** a **Pitch** route's **Range** isn't in the matrix. Set it in the MOD tab.
+
 ## Sending modulation out as MIDI CC
 
-An LFO or envelope can also move a control on external gear. In the LFO panel's
-**MIDI CC** section, click **+ Add CC** and set:
+An LFO or envelope can also move a control on external gear. Scroll down the LFO panel
+to its **MIDI CC** section, click **+ Add CC** and set:
 
 - **Source:** the LFO or envelope;
 - **Port** and **Channel:** where to send it;
@@ -109,7 +156,7 @@ page.
 ## Sending modulation out as CV
 
 With a DC-coupled audio interface, an LFO or envelope can also move a modular synth as
-control voltage, from the LFO panel's **CV** section. See
+control voltage, from the **CV** section at the bottom of the LFO panel. See
 [Controlling modular synths](/software/deckard/manual/modular-synths).
 
 ## Saving
