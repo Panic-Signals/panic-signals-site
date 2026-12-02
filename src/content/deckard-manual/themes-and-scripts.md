@@ -35,9 +35,6 @@ Twelve more are palettes for the screens: **Nord**, **Gruvbox**, **Dracula**,
 **Everforest**, **Monokai**, **Ayu** and **GitHub Dark**. They are not offered as
 desktop themes.
 
-> **Note:** Only in the next release: Deep, Palenight Blue Green, and Palenight's black
-> background. Until then, Palenight is the deep blue-grey one.
-
 <figure class="screenshot">
   <img src="/manual/screenshots/theme-maschine-lfo.png" alt="The LFO page on the MK3's screens in the Maschine theme." loading="lazy" />
   <figcaption>The LFO page in the Maschine theme…</figcaption>
@@ -115,8 +112,6 @@ scripts.
 in DECKARD's repository describes what a script can do.
 
 ## Plug-in mappings
-
-> **Note:** Only in the next release.
 
 On the Control page, the MK3 draws what each knob does above it: a filter's curve over
 its cutoff and resonance, an envelope over its times, an EQ band, a compressor's curve,
