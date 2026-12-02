@@ -68,14 +68,17 @@ do is described in [Modulation](/software/deckard/manual/modulation#lfos-and-env
   removes the focused LFO.
 - **Knobs 1–7** set Shape, Rate, Phase, Level, Quantize, Trigger and Fade in. Fade in
   works once the LFO has a trigger.
-- **The left screen** shows the LFO's name, **the right screen** its wave.
+- **The left screen** shows the LFO's name, **the right screen** its wave. The line down
+  the middle of the wave is the playhead: the wave travels through it at the LFO's rate,
+  and where they cross is what the LFO is sending now (see
+  [The playhead](/software/deckard/manual/modulation#the-playhead)).
 
 In Envelope mode, buttons 1–5 go dark, button 6 becomes **RETRIG**, and button 8 sets
 the trigger to the focused sound. Knobs 1–7 set Attack, Decay, Sustain, Release,
 Level, Quantize and Trigger.
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/mk3-lfo.png" alt="The MK3's two screens on the LFO page, showing LFO 1 and a stepped triangle wave." loading="lazy" />
+  <img src="/manual/screenshots/mk3-lfo.png" alt="The MK3's two screens on the LFO page, showing LFO 1 and a stepped triangle wave with a vertical playhead line through its middle." loading="lazy" />
   <figcaption>The LFO page on the MK3’s screens: LFO 1, a tempo-synced triangle stepped by Quantize.</figcaption>
 </figure>
 
