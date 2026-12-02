@@ -2,7 +2,6 @@
 title: Scrolling sampler
 order: 14
 description: Keep the recent master output in a rolling buffer, select a take, and drag it onto a sound.
-preview: Only in the next release.
 ---
 
 The scrolling sampler keeps the recent master output in memory while you work. It is
