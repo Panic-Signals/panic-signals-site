@@ -96,6 +96,11 @@ its key and uses the key's first note as the root. The readout then names both:
 
 - A question mark (`Key E min? · Root E3?`) means no key stood out and this is the
   likeliest. Check it by ear.
+- When the focused sound's sample is found to be in a key, the scale in the pattern
+  editor goes to it: `Key A min` sets **A Minor**, with the root on the A nearest the
+  root the scale had. **REANALYZE** does the same. A guessed key (with a question mark)
+  and a single note leave the scale alone. See
+  [The scale in the piano roll](/software/deckard/manual/differences-from-maschine#the-scale-in-the-piano-roll).
 - Drag **ROOT** to set it yourself. A root you set is left alone by **REANALYZE**.
 - **PLAYS AT** is the note the sample sounds at now, and **MATCH KEY** tunes it to the
   nearest note of the song's key.
