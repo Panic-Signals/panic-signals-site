@@ -168,6 +168,28 @@ a silent tile shows none.
   <figcaption>Levels on the group tiles (left) and the sound tiles (right).</figcaption>
 </figure>
 
+**Pad tiles show their sound.** In <kbd>PAD MODE</kbd>, each sound's tile on the right
+screen has a small picture under its name:
+
+- **A sample** shows its waveform. While it plays, a line moves across it and the part
+  already played is brighter.
+- **An instrument** shows the last second or so of the sound it's making, scrolling in
+  from the right, with a small keyboard by its name.
+- **An effect** (a sound whose first slot is an effect) shows the same, with **FX** by
+  its name.
+- **Anything else**, such as an Audio plug-in's loop, shows the sound it's making with
+  no icon.
+
+<figure class="screenshot narrow">
+  <img src="/manual/screenshots/mk3-pad-pictures.png" alt="The MK3's right screen on the Pad Mode page. The bottom row of tiles, Kick, Snare, Closed Hat and Clap, each show a sample's waveform, loud at the start and fading out; on Kick a vertical line marks where it is playing. The row above, Bass, Keys and Pad, each show a band of sound with a small keyboard icon by the name, and Tape Delay shows repeating echoes with FX by its name." loading="lazy" />
+  <figcaption>Samples, instruments and an effect in Pad mode.</figcaption>
+</figure>
+
+The pictures only follow the focused group, and only while Pad mode shows. To turn them
+off, use **Pad pictures** in Preferences ▸ Hardware, or on the MK3 press
+<kbd>SETTINGS</kbd>, go to the **HARDWARE** tab, press <kbd>RIGHT</kbd> and turn knob 1,
+**PICTURES**. The tiles are plain again and the screens redraw less often.
+
 ## AUTO is a switch
 
 In Maschine, <kbd>AUTO</kbd> writes automation while you hold it. In DECKARD one press
