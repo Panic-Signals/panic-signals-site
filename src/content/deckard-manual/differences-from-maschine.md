@@ -172,8 +172,6 @@ Three panels in the **View** menu do in the window what otherwise needs hardware
 
 ## Session recording
 
-> **Note:** Only in the next release.
-
 DECKARD can record its own master output to a WAV file, for capturing a live set or
 archiving a session. Maschine has nothing like it.
 

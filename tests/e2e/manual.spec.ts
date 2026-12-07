@@ -4,10 +4,12 @@ test('manual contents lists every chapter in order', async ({ page }) => {
   await page.goto('/software/deckard/manual');
   const items = page.locator('.contents li');
   await expect(items.first()).toContainText('Using this manual');
-  await expect(items).toHaveCount(13);
+  await expect(items).toHaveCount(15);
   await expect(items.nth(8)).toContainText('Multi-output plug-ins');
   await expect(items.nth(10)).toContainText('Controlling modular synths');
   await expect(items.nth(12)).toContainText('Sampler Preview');
+  await expect(items.nth(13)).toContainText('Scrolling sampler');
+  await expect(items.nth(14)).toContainText('The tablet view');
 });
 
 test('a chapter marks itself in the sidebar and numbers its sections', async ({ page }) => {

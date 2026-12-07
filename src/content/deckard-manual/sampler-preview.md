@@ -3,7 +3,6 @@ title: Sampler Preview
 order: 13
 description: A sampler that finds a sample's tempo and key, keeps it in time with the song, splits it into stems and chops it into slices that each play their own way.
 maschine: ['“Sampling and sample mapping” in the Maschine 3 Software Manual']
-preview: Only in the next release.
 ---
 
 Sampler Preview is a second sampler beside Maschine's. It does what the Sampler does,
