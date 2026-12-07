@@ -149,6 +149,10 @@ it:
   sound list, or choose **View ▸ Fold to Scale**. Do the same again to see every note.
 - A note outside the scale keeps its row, so folding never hides a note.
 - Dragging a note up or down a row moves it one step of the scale, not one semitone.
+- The controller does the same. The **PITCH** knob of the Events and Step pages, and
+  the 4-D encoder's up and down in Keyboard mode, move each note one step of the
+  scale. A note outside the scale goes to the nearest note of it first. With
+  <kbd>SHIFT</kbd>, the 4-D encoder still moves notes by an octave.
 - Every key is named when its row is tall enough.
 - With the **Chromatic** scale, every note is in the scale and nothing folds.
 
