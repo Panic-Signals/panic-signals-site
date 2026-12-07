@@ -1,6 +1,6 @@
 ---
 title: The tablet view
-order: 13
+order: 15
 description: Show the MK3 or the JAM on an iPad or Android tablet over Wi-Fi — how to pair it, how to add a second one, and what the numbers in Advanced are for.
 ---
 

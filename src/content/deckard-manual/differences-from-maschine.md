@@ -132,6 +132,33 @@ Once you press play, <kbd>⌘V</kbd> pastes after the copied notes again until y
 playhead in the pattern again. To paste somewhere else, right-click the note area and
 choose **Paste**: the notes go where you clicked.
 
+## The scale in the piano roll
+
+The piano roll shows the scale chosen in the menu beside **QUANTIZE**. Rows of notes
+in the scale are plain, and rows outside it are tinted with the sound's colour.
+
+**Fold to Scale** hides the rows outside the scale, so every row you see is a note of
+it:
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/piano-roll-fold.png" alt="The piano roll folded to A Minor. The Fold to Scale button, three lines with a bracket closing on them, is lit at the bottom of the strip of mode buttons on the left. Every key is named, from E2 up to B3, with no sharps between them, and the A3 key is in the sound's colour. Four notes sit on the rows." loading="lazy" />
+  <figcaption>Folded to A Minor: only the scale's notes have rows, and every key is named.</figcaption>
+</figure>
+
+- Click the **Fold to Scale** button, the last in the strip of mode buttons left of the
+  sound list, or choose **View ▸ Fold to Scale**. Do the same again to see every note.
+- A note outside the scale keeps its row, so folding never hides a note.
+- Dragging a note up or down a row moves it one step of the scale, not one semitone.
+- The controller does the same. The **PITCH** knob of the Events and Step pages, and
+  the 4-D encoder's up and down in Keyboard mode, move each note one step of the
+  scale. A note outside the scale goes to the nearest note of it first. With
+  <kbd>SHIFT</kbd>, the 4-D encoder still moves notes by an octave.
+- Every key is named when its row is tall enough.
+- With the **Chromatic** scale, every note is in the scale and nothing folds.
+
+When a [Sampler Preview](/software/deckard/manual/sampler-preview#key-and-root) finds
+that a sample is in a key, the scale follows it.
+
 ## Without a controller
 
 Three panels in the **View** menu do in the window what otherwise needs hardware:
