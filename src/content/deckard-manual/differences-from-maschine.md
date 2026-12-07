@@ -56,6 +56,7 @@ written to behave like Maschine's. They're close, but not identical.
 | Pad pressure only shapes Note Repeat. | Each sound's **Pad Touch** setting can record pressure as aftertouch or a CC. See [Expressive recording](/software/deckard/manual/expression). |
 | A plug-in's extra outputs reach the mixer by routing them into other sounds' audio inputs. | Each extra output gets its own mixer strip. See [Multi-output plug-ins](/software/deckard/manual/multi-output-plug-ins). |
 | Plug-ins run on macOS and Windows. | Plug-ins run on macOS, Windows and Linux. DECKARD loads VST3 plug-ins, VST2 plug-ins that have a VST3 version, and Audio Units on macOS. On Linux, Windows plug-ins run through Wine and yabridge (**Preferences ▸ Plug-ins: Manager ▸ Windows plug-ins**). |
+| Audio plays from inside a pattern, as a loop. | Audio clips can also sit anywhere on the song, on a row for each sound. See [Audio clips in the Song view](#audio-clips-in-the-song-view). |
 | **Edit ▸ Undo** steps back one at a time. | **Edit ▸ Undo History** also jumps back up to 30 steps at once. |
 
 </div>
@@ -237,6 +238,72 @@ recording survives a crash. It also stops cleanly on its own when:
 **Preferences** has a **recording folder** and a **disk-reserve** (in MB) setting for
 session recording.
 
+## Audio clips in the Song view
+
+In Maschine, audio lives inside a pattern as a loop. In DECKARD's Song view you can also
+put **audio clips** straight onto the song: stretches of audio files that start wherever
+you place them, on a row of their own for each sound.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/song-audio-clips.png" alt="Song view with Group A1 opened to three sound rows named Vocal, Pad and Sound 3. The Vocal row has an audio clip from bar 2 to bar 4, and the Pad row has two clips, at bar 6 and from bar 9 to bar 12, each showing its file name and waveform. The last clip is outlined as selected." loading="lazy" />
+  <figcaption>A group opened to its sounds, with audio clips on their rows.</figcaption>
+</figure>
+
+### Showing a group's sounds
+
+Click the triangle beside a group's name in the Song view. The group opens to show a row
+for each of its sounds that has something loaded, and one empty row after them, so
+there is always a row to drop audio onto. Click the triangle again to close it. A closed
+group shows a thin line in its lane wherever its sounds have audio clips.
+
+### Adding a clip
+
+Drag audio onto a sound's row from any of these:
+
+- a sample in the **Browser**, from the results or the **FILES** tab;
+- a recorded take on the **Sampling** page;
+- an audio file from Finder or your file manager. If you drop several files at once,
+  only the first is placed.
+
+The clip starts at the bar where you drop it and plays the whole file.
+
+### Editing clips
+
+- **Move:** drag a clip along its row, or onto another sound's row in any open group.
+- **Trim:** drag either edge. Trimming the start keeps the rest of the audio where it
+  was in the song.
+- **Split:** right-click a clip and choose **Split** to cut it at the pointer, or press
+  <kbd>⌘E</kbd> to cut the selected clip at the song's play position.
+- **Duplicate:** right-click and choose **Duplicate**, or press <kbd>⌘D</kbd>. The copy
+  goes straight after the clip.
+- **Delete:** right-click and choose **Delete**, or press <kbd>Delete</kbd>. The audio
+  file stays on disk.
+
+Moves, trims and drops snap to bars. Hold <kbd>Alt</kbd> to place freely. Click a clip
+to select it: the keys above act on the clip you selected last, and stop acting on it
+once you select notes or a pattern clip, or click in the pattern editor. Every edit can
+be undone.
+
+### How clips play
+
+- Clips play when the **song** plays. They're silent while a scene or pattern plays in
+  the Ideas view.
+- A clip goes through its sound's effects, level, pan, sends and mute, and is heard
+  along with whatever the sound's instrument plays from patterns.
+- Where two clips on a row overlap, the later one cuts the earlier one off. Move the
+  later one away and the earlier one plays in full again.
+- A clip starts on its beat and then plays at the file's own speed. It isn't stretched
+  to the tempo: if you change the tempo, the clip starts in the same place and ends
+  somewhere else.
+- **File ▸ Export Audio** includes clips, for the whole song, a range of sections, and
+  stems.
+
+> **Note:** A clip's file is loaded whole into memory, about 115 MB for five minutes of
+> stereo audio. A clip whose file can't be found is drawn hatched and is silent.
+
+A file inside the project's folder is remembered by its place in that folder, and
+**File ▸ Save As…** and **Save a Copy As…** copy those files along to the new folder.
+
 ## Not there yet
 
 These parts of Maschine aren't in DECKARD yet:
@@ -257,7 +324,7 @@ These parts of Maschine aren't in DECKARD yet:
   byte.
 - **What DECKARD adds is saved in an extra block** inside the `.mxprj`: note
   expression, ratchets, LFOs and envelopes, mod-matrix routes, CC and CV routes, each
-  sound's Pad Touch settings and extra-output strips.
+  sound's Pad Touch settings, extra-output strips and the Song view's audio clips.
   Maschine skips the block, so the project still opens there.
 - **Replicant, Plaits, Zhora and the Tuner** are saved like plug-ins. Maschine reports them as missing
   plug-ins and can't play them, but keeps their settings when it saves.
@@ -271,7 +338,8 @@ These parts of Maschine aren't in DECKARD yet:
     <li>ratchets: each note plays once again;</li>
     <li>where you moved an audio loop to: it starts on the first beat again;</li>
     <li>each sound’s Pad Touch settings;</li>
-    <li>the mixer strips of multi-output plug-ins.</li>
+    <li>the mixer strips of multi-output plug-ins;</li>
+    <li>the Song view’s audio clips. Their files stay on disk.</li>
   </ul>
   <p>Your notes, patterns, sounds and settings that Maschine has too are kept. Replicant and Plaits keep their settings, but Maschine can’t play them.</p>
   <p><strong>To keep DECKARD’s features,</strong> save in Maschine with <strong>File ▸ Save As…</strong> under a new name, or keep a copy of the project before you open it in Maschine.</p>
