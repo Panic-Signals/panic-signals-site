@@ -239,6 +239,47 @@ recording survives a crash. It also stops cleanly on its own when:
 **Preferences** has a **recording folder** and a **disk-reserve** (in MB) setting for
 session recording.
 
+## Sampling from another app
+
+In **Sampling ▸ RECORD**, DECKARD has a fourth **SOURCE**, **App**, beside **Ext. Ster.**,
+**Ext. Mono** and **Internal**. It records what another application plays, such as a
+browser, Spotify or Apple Music, with no loopback driver to install. Maschine has nothing
+like it.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/sampling-record-app.png" alt="The Sampling panel's RECORD tab. A line reads No sample: record one, or load one into the sound's Sampler. Below it are an empty input meter with THRESHOLD 0.0 dB, a START button, a dimmed CANCEL button and the hint Press START to record your input source. Along the bottom, the RECORDING section shows MODE Detect and THRESHOLD 0.0 dB, and the INPUT section shows SOURCE App and APP All apps. There is no MONITOR field." loading="lazy" />
+  <figcaption>RECORD with SOURCE set to App, ready to record every other application.</figcaption>
+</figure>
+
+1. Set **SOURCE** to **App**.
+2. Choose what to record in **APP**: **All apps** records everything the computer plays
+   except DECKARD itself, or pick one application by name.
+3. Arm the recording as usual, in **Detect**, **Sync** or **Loop**.
+4. Press play in the other application.
+
+You can arm before the application makes a sound. While it's silent, the info bar reads
+**Waiting for** and its name. The recording carries on through pauses and track changes,
+and silence fills the gaps.
+
+- **MONITOR** is hidden with **App**: you already hear the application through your
+  speakers.
+- **Auto** can't start with **App**, as there's no instrument for it to play.
+- An application that has played audio this session stays in the list after it stops.
+  On macOS every open application is listed, whether or not it's playing.
+- **APP**, like the other RECORD settings, isn't saved in the project.
+
+### What your computer needs
+
+- **macOS 14.2 or later.** The first time, macOS asks whether DECKARD may record other
+  applications' audio. If you choose **Don't Allow**, the recording stays silent and the
+  panel says DECKARD isn't allowed. To change your answer, turn DECKARD on in **System
+  Settings ▸ Privacy & Security ▸ Screen & System Audio Recording**, then set
+  **SOURCE** away from **App** and back.
+- **Windows 10 version 2004 or later.** Applications running as administrator aren't
+  listed.
+- **Linux with PipeWire** as the sound server, as on current Ubuntu and Fedora. Without
+  it, the panel reads **PipeWire isn't running**.
+
 ## Not there yet
 
 These parts of Maschine aren't in DECKARD yet:
