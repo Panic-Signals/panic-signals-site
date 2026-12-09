@@ -60,6 +60,26 @@ written to behave like Maschine's. They're close, but not identical.
 
 </div>
 
+## Small screens
+
+Turn on **Small screen workarounds** in **Preferences ▸ General** when DECKARD is in a
+narrow or short window, or when the **Browser** is open. The setting keeps the normal
+layout and gestures when it is off, and adds scrolling where the complete controls do
+not fit:
+
+- long dialogs and menus stay inside the window and can be scrolled, including plug-in
+  format and vendor menus, macro targets, recent projects and **Undo History**;
+- the **Song**, **LFO**, **Mixer** and plug-in views keep their controls reachable in a
+  narrow layout;
+- the Mixer no longer draws a second decorative scrollbar below its strips, so that space
+  is available for the controls. Scroll the strips with the wheel or a side swipe, and
+  choose long input and output lists from their routing menus;
+- the Sampling view keeps its natural control sizes and has its own horizontal scrolling.
+  See [Scrolling the Sampling view](../sampler-preview#scrolling-the-sampling-view) for
+  the gestures and the way its waveform and recorder scrolling stay separate.
+
+This is a DECKARD window-layout aid; it does not change the project or the sound it plays.
+
 ## Ratchets
 
 

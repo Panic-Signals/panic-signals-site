@@ -18,6 +18,9 @@ work as they do in Maschine, see NI's manual.
 
 ## Scrolling the Sampling view
 
+For the complete small-screen layout, including menus, Song, LFO and Mixer scrolling,
+see [Small screens](../differences-from-maschine#small-screens).
+
 With **Small screen workarounds** on, the Sampling view keeps its natural control sizes and
 can be wider than the space available for it. This is especially useful when the **Browser**
 is open.
