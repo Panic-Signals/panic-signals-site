@@ -18,9 +18,9 @@ work as they do in Maschine, see NI's manual.
 
 ## Scrolling the Sampling view
 
-When the **Browser** is open, the Sampling view keeps its natural control sizes and can be
-wider than the space available for it. The same horizontal view is available when
-**Small screen workarounds** is on.
+With **Small screen workarounds** on, the Sampling view keeps its natural control sizes and
+can be wider than the space available for it. This is especially useful when the **Browser**
+is open.
 
 - Use a two-finger side swipe to move the complete Sampling view horizontally.
 - Hold <kbd>Shift</kbd> while using the mouse wheel to move the complete Sampling view.
