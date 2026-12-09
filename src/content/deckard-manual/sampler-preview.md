@@ -16,6 +16,20 @@ page.
 Everything below is DECKARD's own. For recording, the edit functions and zones, which
 work as they do in Maschine, see NI's manual.
 
+## Scrolling the Sampling view
+
+When the **Browser** is open, the Sampling view keeps its natural control sizes and can be
+wider than the space available for it. The same horizontal view is available when
+**Small screen workarounds** is on.
+
+- Use a two-finger side swipe to move the complete Sampling view horizontally.
+- Hold <kbd>Shift</kbd> while using the mouse wheel to move the complete Sampling view.
+- Over the sample waveform, an unmodified wheel still pans or zooms the waveform.
+- On an empty sound's **RECORD** page, an unmodified wheel stays with the recorder view.
+
+This lets you reach the controls at the right without shrinking the Sampling view, while
+the waveform and recorder keep their own scrolling behavior.
+
 <aside class="callout warning" role="note">
   <p class="callout-title">Maschine doesn't read these settings</p>
   <p>A Sampler Preview's tempo, key, stems and per-slice settings are saved in a part of the project only DECKARD reads. Maschine opens the sound as a plain Sampler, and loses the rest if it saves the project. See <a href="/software/deckard/manual/differences-from-maschine#files-and-maschine">Files and Maschine</a>.</p>
