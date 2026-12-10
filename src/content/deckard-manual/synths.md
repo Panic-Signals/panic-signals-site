@@ -62,7 +62,7 @@ a pad for each drum you want. Kicks, toms, snares, zaps and bells all come from 
 | --- | --- |
 | **Voice** | The oscillator (sine, triangle, square or saw) and its **Pitch**, the pitch modulator (**Type**, **Speed** and **Depth**), and **Decay**, **Level** and **Pan**. |
 | **Partner** | **Ring** and **Cross**, which bring in another sound ([see below](#a-partner-for-ring-and-cross-modulation)), **Low Boost**, the Decimator and **Accent**. |
-| **Delay** | A stereo delay whose echoes cross from side to side. |
+| **Delay** | A stereo delay whose echoes cross from side to side, and **Grain**, which repeats a sliver of the drum. |
 | **Side-Chain Input** | The sound Tribe takes as its partner. |
 
 ### The voice
@@ -99,11 +99,16 @@ Notes you enter in the step sequencer have a velocity of 100, so they aren't acc
 until you raise their velocity. Like every knob on Tribe, **Accent** can be automated and
 set per step.
 
-### Low Boost, the Decimator and the delay
+### Low Boost, the Decimator, Grain and the delay
 
 - **Low Boost** lifts the low end, and distorts as you turn it up.
 - **Decim Frq** lowers the sample rate and **Decim Bit** the bit depth, for a grainy,
   crushed sound. Both are off at 0.
+- **Grain**, on the **Delay** page, records a very short piece of the drum and repeats
+  it, for a buzz, a stutter or a held tone. **Balance** mixes it in, and is off at 0.
+  **Speed** sets how often a new piece is recorded, in 16th notes from 128 down to a
+  tenth of one, following the tempo. Turning it up also makes the piece shorter. Every
+  hit starts a new recording, so the piece is the start of the drum.
 - **Delay ▸ Depth** sets the level of the echoes and how long they repeat, with one
   knob. **Time** runs from 5 ms to 2 s. With **Sync** on, **Time** counts in 16th notes
   instead, from a quarter of one to 8, and follows the tempo.
