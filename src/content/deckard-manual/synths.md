@@ -72,7 +72,8 @@ notes transpose it. Each hit starts the sound again and lets it ring for the **D
 time; letting go of the pad doesn't cut it short.
 
 The modulator bends the pitch. **Depth** sets how far and which way, and at 0 the
-modulator does nothing. **Speed** runs from 0.1 Hz up to 5 kHz, fast enough to change
+modulator does nothing. A little goes a long way on a low drum: full **Depth** is
+12 kHz, whatever **Pitch** is set to. **Speed** runs from 0.1 Hz up to 5 kHz, fast enough to change
 the tone of the sound and not only its pitch. **Type** chooses its shape:
 
 | Type | What the pitch does |
@@ -81,7 +82,7 @@ the tone of the sound and not only its pitch. **Type** chooses its shape:
 | **Square** | Switches between two pitches. |
 | **Triangle** | Rises and falls. |
 | **S&H** | Takes a new random pitch on every cycle. |
-| **Noise** | Wanders at random, faster as you raise **Speed**: the one for snares. |
+| **Noise** | Turns the pitch into hiss, which fades through each cycle of **Speed**: the one for snares. |
 | **Envelope** | Sweeps once from **Depth** down to the pitch: the one for kicks and toms. |
 
 <figure class="screenshot">
