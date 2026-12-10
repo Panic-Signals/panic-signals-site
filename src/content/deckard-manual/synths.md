@@ -60,7 +60,7 @@ a pad for each drum you want. Kicks, toms, snares, zaps and bells all come from 
 
 | Page | What's on it |
 | --- | --- |
-| **Voice** | The oscillator (sine or triangle) and its **Pitch**, the pitch modulator (**Type**, **Speed** and **Depth**), and **Decay**, **Level** and **Pan**. |
+| **Voice** | The oscillator (sine, triangle, square or saw) and its **Pitch**, the pitch modulator (**Type**, **Speed** and **Depth**), and **Decay**, **Level** and **Pan**. |
 | **Partner** | **Ring** and **Cross**, which bring in another sound ([see below](#a-partner-for-ring-and-cross-modulation)), **Low Boost**, the Decimator and **Accent**. |
 | **Delay** | A stereo delay whose echoes cross from side to side. |
 | **Side-Chain Input** | The sound Tribe takes as its partner. |
