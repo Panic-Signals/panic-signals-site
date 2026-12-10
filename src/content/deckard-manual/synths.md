@@ -73,7 +73,7 @@ time; letting go of the pad doesn't cut it short.
 
 The modulator bends the pitch. **Depth** sets how far and which way, and at 0 the
 modulator does nothing. A little goes a long way on a low drum: full **Depth** is
-12 kHz, whatever **Pitch** is set to. **Speed** runs from 0.1 Hz up to 5 kHz, fast enough to change
+about 2.6 kHz, whatever **Pitch** is set to. **Speed** runs from 0.1 Hz up to 5 kHz, fast enough to change
 the tone of the sound and not only its pitch. **Type** chooses its shape:
 
 | Type | What the pitch does |
