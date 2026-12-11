@@ -50,7 +50,7 @@ box.
 ## Tribe
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/tribe.png" alt="Tribe's Voice page in the Control area: Wave and Pitch under Oscillator, Type, Speed and Depth under Modulation, and Decay, Level and Pan under Amp. Its other tabs are Partner, Delay and Side-Chain Input." loading="lazy" />
+  <img src="/manual/screenshots/tribe.png" alt="Tribe's Voice page in the Control area: Wave and Pitch under Oscillator, Type, Speed and Depth under Modulation, and Decay, Level and Pan under Amp. Type is Envelope, Speed reads 55 ms, and the Depth knob is filled from its centre to the right at +30. Its other tabs are Partner, Delay and Side-Chain Input." loading="lazy" />
   <figcaption>Tribe's Voice page.</figcaption>
 </figure>
 
@@ -67,23 +67,38 @@ a pad for each drum you want. Kicks, toms, snares, zaps and bells all come from 
 
 ### The voice
 
-**Pitch** sets the pad's pitch, from 20 Hz to 12 kHz. Played from the keyboard, other
+**Pitch** sets the pad's pitch, from 31 Hz to 8.8 kHz. Played from the keyboard, other
 notes transpose it. Each hit starts the sound again and lets it ring for the **Decay**
 time; letting go of the pad doesn't cut it short.
 
-The modulator bends the pitch. **Depth** sets how far and which way, and at 0 the
-modulator does nothing. A little goes a long way on a low drum: full **Depth** is
-about 7.6 kHz, whatever **Pitch** is set to, and half is a quarter of that. **Speed** runs from 0.1 Hz up to 5 kHz, fast enough to change
-the tone of the sound and not only its pitch. **Type** chooses its shape:
+The modulator bends the pitch. **Depth** sets how far and which way. Its knob rests in
+the middle and fills to the right for a positive depth and to the left for a negative
+one; at 0 the modulator does nothing. A little goes a long way on a low drum: +30 lifts
+a 100 Hz kick to about 340 Hz, and full **Depth** takes it past 10 kHz. A negative
+**Depth** pulls the pitch down, and where that would take it below about 18 Hz the
+oscillator idles there until the modulator lets go. **Type** chooses the shape:
 
 | Type | What the pitch does |
 | --- | --- |
-| **Saw** | Jumps up and falls back, over and over. |
-| **Square** | Switches between two pitches. |
-| **Triangle** | Rises and falls. |
+| **Saw** | Jumps to the top of the swing and falls to the bottom, over and over. |
+| **Square** | Switches between the top and the bottom. |
+| **Triangle** | Falls from the top to the bottom and climbs back. |
 | **S&H** | Takes a new random pitch on every cycle. |
-| **Noise** | Turns the pitch into hiss, which fades through each cycle of **Speed**: the one for snares. |
-| **Envelope** | Sweeps once from **Depth** down to the pitch: the one for kicks and toms. |
+| **Noise** | Stays put, with hiss laid over the tone: the one for snares. |
+| **Envelope** | Sweeps once from **Depth** to the pitch: the one for kicks and toms. |
+
+**Speed** sets how fast the shape runs, and what it reads depends on **Type**:
+
+- With **Envelope** it reads the length of the sweep, from 6.35 s down to 7 ms. A short
+  sweep is a kick's thump and a long one a falling zap. With a negative **Depth** on a
+  low drum you hear a thump, a gap, then a quick rise to the pitch.
+- With the other types it reads a rate, from 0.03 Hz up to 5 kHz. Slow rates are heard
+  as the pitch moving. Fast ones change the tone of the sound, for bells and metal.
+
+**Noise** works differently from the rest. **Depth** sets how much hiss there is, and
+its direction makes no difference: a little sits under the tone, around the middle of
+either side it is as loud as the tone, and near full it replaces it. The hiss swells
+and fades twice in every cycle of **Speed**, so a slow **Speed** makes it pulse.
 
 <figure class="screenshot">
   <img src="/manual/screenshots/mk3-tribe.png" alt="The MK3's screens showing Tribe's Voice page: Wave, Pitch, Type, Speed and Depth on the left screen, Decay, Level and Pan on the right, with page 1 of 4." loading="lazy" />
