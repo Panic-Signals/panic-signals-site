@@ -50,7 +50,7 @@ box.
 ## Tribe
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/tribe.png" alt="Tribe's Voice page in the Control area: Wave and Pitch under Oscillator, Type, Speed and Depth under Modulation, and Decay, Level and Pan under Amp. Type is Envelope, Speed reads 55 ms, and the Depth knob is filled from its centre to the right at +30. Its other tabs are Partner, Delay and Side-Chain Input." loading="lazy" />
+  <img src="/manual/screenshots/tribe.png" alt="Tribe's Voice page in the Control area: Wave and Pitch under Oscillator, Type, Speed and Depth under Modulation, and Decay, Level and Pan under Amp. Type is Envelope, Speed reads 55 ms, and the Depth knob is filled from its centre to the right at +30. Its other tabs are Tone, Delay, Side-Chain Effects and Side-Chain Input." loading="lazy" />
   <figcaption>Tribe's Voice page.</figcaption>
 </figure>
 
@@ -61,8 +61,9 @@ a pad for each drum you want. Kicks, toms, snares, zaps and bells all come from 
 | Page | What's on it |
 | --- | --- |
 | **Voice** | The oscillator (sine, triangle, square or saw) and its **Pitch**, the pitch modulator (**Type**, **Speed** and **Depth**), and **Decay**, **Level** and **Pan**. |
-| **Partner** | **Ring** and **Cross**, which bring in another sound ([see below](#a-partner-for-ring-and-cross-modulation)), **Low Boost** and the Decimator. |
+| **Tone** | **Low Boost** and the Decimator. |
 | **Delay** | A stereo delay whose echoes cross from side to side, and **Grain**, which repeats a slice of the drum as a stutter. |
+| **Side-Chain Effects** | **Ring** and **Cross**, which bring in another sound ([see below](#a-partner-for-ring-and-cross-modulation)). |
 | **Side-Chain Input** | The sound Tribe takes as its partner. |
 
 ### The voice
@@ -101,7 +102,7 @@ either side it is as loud as the tone, and near full it replaces it. The hiss sw
 and fades twice in every cycle of **Speed**, so a slow **Speed** makes it pulse.
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/mk3-tribe.png" alt="The MK3's screens showing Tribe's Voice page: Wave, Pitch, Type, Speed and Depth on the left screen, Decay, Level and Pan on the right, with page 1 of 4." loading="lazy" />
+  <img src="/manual/screenshots/mk3-tribe.png" alt="The MK3's screens showing Tribe's Voice page: Wave, Pitch, Type, Speed and Depth on the left screen, Decay, Level and Pan on the right, with page 1 of 5." loading="lazy" />
   <figcaption>Tribe on the MK3. Its pages are on the page buttons like any plug-in's.</figcaption>
 </figure>
 
@@ -115,13 +116,13 @@ others, set **Level** per step: like every knob on Tribe, it can be automated.
 - **Low Boost** lifts the low end, and distorts as you turn it up.
 - **Decim Frq** lowers the sample rate and **Decim Bit** the bit depth, for a grainy,
   crushed sound. Both are off at 0.
-- **Grain**, on the **Delay** page, records a slice of the drum and repeats it end to
-  end, for a stutter, a buzz or a held tone. **Balance** crossfades from the plain drum
-  to the slices, and is off at 0. **Speed** sets how long a slice is: half the number of
-  16th notes it reads, from 128 down to a tenth of one, following the tempo. Every hit
-  starts again from the start of the drum. Slices run in groups of eight, and the first
-  and the sixth of each group are recorded fresh, which gives the stutter its uneven
-  rhythm. Once the drum has died away, the next recording is silence.
+- **Grain**, on the **Delay** page, records a slice of the drum and repeats it, then
+  records a later one and repeats that, stepping down the drum's tail. **Balance**
+  crossfades from the plain drum to the slices, and is off at 0. **Speed** runs from 0
+  to 127 and sets how long a slice is, following the tempo: a quarter note at the
+  bottom, a 32nd note in the middle, and short enough at the top to turn the drum into
+  a buzz. Every hit starts again from the start of the drum. Once the drum has died
+  away, the next recording is silence.
 - **Delay ▸ Depth** sets the level of the echoes and how long they repeat, with one
   knob. **Time** runs from 5 ms to 2 s. With **Sync** on, **Time** counts in 16th notes
   instead, from a quarter of one to 8, and follows the tempo.
@@ -140,7 +141,12 @@ The partner can be anything: another Tribe, a sample, a plug-in. To choose it:
 
 1. Go to Tribe's **Side-Chain Input** page.
 2. Turn **Source** to the sound you want.
-3. Go back to **Partner** and raise **Ring** or **Cross**.
+3. Go to **Side-Chain Effects**, the page before it, and raise **Ring** or **Cross**.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/tribe-side-chain-effects.png" alt="Tribe's Side-Chain Effects page in the Control area, with two knobs under Side-Chain: Ring at 60 % and Cross at 0 %." loading="lazy" />
+  <figcaption>Ring and Cross, on the page before Side-Chain Input.</figcaption>
+</figure>
 
 <figure class="screenshot">
   <img src="/manual/screenshots/tribe-side-chain.png" alt="Tribe's Side-Chain Input page in the Control area: Source set to A1:S2, a Gain knob at +20.0 dB, and a filter with Center Freq and Width." loading="lazy" />
