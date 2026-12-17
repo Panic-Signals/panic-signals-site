@@ -170,6 +170,18 @@ Three panels in the **View** menu do in the window what otherwise needs hardware
   included, and what DECKARD sends to each output. It helps when setting up MPE
   keyboards and MIDI CC routes.
 
+### Keyboard shortcuts for playback and recording
+
+In the main window, press <kbd>Space</kbd> to play or stop. To play the current
+scene or song from the beginning, press <kbd>Ctrl</kbd> + <kbd>Space</kbd>.
+
+- <kbd>Shift</kbd> + <kbd>Space</kbd> starts playback and recording together. While playing,
+  press it to turn recording on or off without stopping playback.
+- From a stop, <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> counts in before recording from the
+  beginning. Set the number of bars in **Preferences**. The shortcut always
+  counts in for at least one bar.
+- On the Sampling page, <kbd>Shift</kbd> + <kbd>Enter</kbd> plays or stops the selected sample.
+
 ## Session recording
 
 DECKARD can record its own master output to a WAV file, for capturing a live set or
