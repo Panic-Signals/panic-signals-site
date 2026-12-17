@@ -1,6 +1,6 @@
 ---
 title: The Maschine Mikro MK3
-order: 16
+order: 7
 description: Connect the Mikro, record a pattern, slice a sample and use the encoder and Smart Strip to control DECKARD.
 maschine: ['the Maschine Mikro MK3 Manual']
 ---
@@ -98,6 +98,15 @@ a step division and turn snapping on. Pad 16 switches snapping on or off.
 Use the arrows to choose **Step**, **Snap**, **Nudge** or **Quick** and turn
 the encoder to change it. Press <kbd>FOLLOW</kbd> to close Grid. With Grid
 closed, <kbd>FOLLOW</kbd> switches playhead following on or off.
+
+<figure>
+  <img src="/manual/diagrams/mikro-grid.svg" alt="Mikro MK3 Grid page. The OLED reads STEP 1/16 [SNAP]. Pad 5 selects sixteenth notes and pad 16 switches snapping on or off." width="800" height="400" />
+  <figcaption>The Mikro's OLED and Grid controls, enlarged. The top line names the page and setting. The arrow marks the value you can change. The bottom line shows the step division and whether snapping is on.</figcaption>
+</figure>
+
+Try pad 5 for sixteenth notes. Pads 5 and 16 light up together, shown in cyan
+above. Press pad 16 and the display changes from **[SNAP]** to **[FREE]**.
+Press it again to turn snapping back on. A **T** marks a triplet division.
 
 On **Events**, press a pad to select that sound's notes. In Keyboard and Chords,
 Events lays out individual pitches in semitone steps, even when the playing
