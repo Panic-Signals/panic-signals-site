@@ -292,7 +292,7 @@ The metronome in Maschine is a simple on/off click. DECKARD's metronome has more
   <figcaption>Right-click the metronome icon for metronome settings.</figcaption>
 </figure>
 
-- **Advanced metronome** turns the extra metronome controls on or off. When it's off, the metronome uses the standard click.
+- **Advanced metronome** turns the extra metronome settings on or off. When it's off, the metronome uses the standard click and the extra settings are hidden.
 - **Sound** chooses the metronome sound: **click**, **beep**, **clave**, **rimshot**, **cowbell**, **soft_tick**, or **hihat**.
 - **8th notes** adds quieter off-beat clicks between the main beats, for practising with an eighth-note feel.
 - **Swing** moves those off-beat clicks earlier or later (-100% to +100%, with 0% in the centre).
