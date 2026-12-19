@@ -292,6 +292,26 @@ and silence fills the gaps.
 - **Linux with PipeWire** as the sound server, as on current Ubuntu and Fedora. Without
   it, the panel reads **PipeWire isn't running**.
 
+## Metronome
+
+The metronome in Maschine is a simple on/off click. DECKARD's metronome has more sounds and timing options.
+
+- Click the **metronome** icon in the header to turn it on or off (or press <kbd>SHIFT</kbd> + <kbd>TAP</kbd> on the controller).
+- Right-click the **metronome** icon to open its settings.
+
+<figure class="screenshot narrow">
+  <img src="/manual/screenshots/metronome-menu.png" alt="The metronome menu, showing Advanced metronome, sound choices, 8th notes, Swing, and Volume." loading="lazy" />
+  <figcaption>Right-click the metronome icon for metronome settings.</figcaption>
+</figure>
+
+- **Advanced metronome** turns the extra metronome settings on or off. When it's off, the metronome uses the standard click and the extra settings are hidden.
+- **Sound** chooses the metronome sound: **click**, **beep**, **clave**, **rimshot**, **cowbell**, **soft_tick**, or **hihat**.
+- **8th notes** adds quieter off-beat clicks between the main beats, for practising with an eighth-note feel.
+- **Swing** moves those off-beat clicks earlier or later (-100% to +100%, with 0% in the centre).
+- **Volume** sets the metronome level.
+
+The metronome follows the song's tempo and time signature. When **8th notes** is on, the off-beats stay quieter than the main beats.
+
 ## Not there yet
 
 These parts of Maschine aren't in DECKARD yet:
