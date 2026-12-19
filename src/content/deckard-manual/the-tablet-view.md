@@ -40,6 +40,11 @@ block gives both ways in, because not every tablet has a camera pointed at the s
 - **Without one.** Open the address in the tablet's browser — type it exactly — and then
   type the six digits underneath.
 
+**Address** chooses how the address is given: by name (`deckard.local`) or by this
+computer's IP address. Some networks and tablets can't find the name, and the IP address
+works on all of them. The square code changes with it, so choose before you scan. DECKARD
+remembers the choice.
+
 The address and the number both belong to that panel. **Copy address** and **Copy code** put
 them on this computer's clipboard, not the tablet's — useful for pasting into a message, or
 straight across from a Mac to an iPad signed in to the same account.
@@ -48,12 +53,20 @@ Once a tablet has joined, the block folds away — it has done its job. To pair 
 press **Show the codes again**.
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/tablet-view-pairing.png" alt="The MK3's block while it waits for a tablet: the panel's name, a square code, the words Camera: point it at the code, then No camera: open this in the tablet's browser with the address under it and a Copy address button, then the words then type this code with six large digits and a Copy code button, and below them a button reading Also serve the Jam." loading="lazy" />
-  <figcaption>The MK3's block while it waits: the code for a camera, the address and number for everything else, and the way to add the other panel without stopping this one.</figcaption>
+  <img src="/manual/screenshots/tablet-view-pairing.png" alt="The Tablet View window while the Jam waits for a tablet: Address, with Name (deckard.local) and IP address (192.168.1.20), the second chosen; then a square code, the words Camera: point it at the code, then No camera: open this in the tablet's browser with the address under it and a Copy address button, then the words then type this code with six large digits and a Copy code button." loading="lazy" />
+  <figcaption>The Jam's block while it waits: the code for a camera, the address and number for everything else.</figcaption>
 </figure>
 
 > **Note:** Adding the page to the tablet's Home Screen is worth doing once. iOS then opens
 > it without browser toolbars, and remembers the address.
+
+## Starting it from the controller
+
+The JAM can be shared from an MK3 or a Maschine+ too, without going to the computer. Press
+<kbd>SETTINGS</kbd>, go to the **VIRTUAL JAM** tab, and press **START** (display button 8).
+The right screen shows the code to scan. See
+[The virtual Jam](/software/deckard/manual/maschine-plus#the-virtual-jam). On a computer it
+uses the address you chose in the window. A Maschine+ always uses its IP address.
 
 ## Two tablets
 
@@ -106,8 +119,9 @@ choose, and no saved shortcut survives that.
 ## If it doesn't connect
 
 - **The address with a name in it doesn't work.** `deckard.local` is found by the local
-  network, and some routers and tablets won't find it. DECKARD shows the machine's numeric
-  address instead when it cannot advertise its name at all; if it says *mDNS unavailable and
+  network, and some routers and tablets won't find it. Choose **IP address** beside
+  **Address** and scan the code again. DECKARD does this by itself
+  when it cannot advertise its name at all; if it says *mDNS unavailable and
   no LAN address found*, the machine is not on a network it can see, and the tablet cannot
   reach it until it is.
 - **A tablet says the session ended.** That is what stopping looks like from the tablet's
