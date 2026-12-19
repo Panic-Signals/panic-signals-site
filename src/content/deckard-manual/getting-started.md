@@ -12,7 +12,8 @@ description: Install DECKARD, open your Maschine projects, and connect an MK3, a
   between **WASAPI** and your audio interface's **ASIO** driver, for lower latency.
 - **Optional: a Maschine MK3**, or a Maschine+ in controller mode. DECKARD drives its
   pads, buttons, knobs, lights and both screens itself, so Maschine doesn't need to be
-  installed.
+  installed. A Maschine+ can also
+  [run DECKARD by itself](/software/deckard/manual/maschine-plus), without a computer.
 - **Optional: a Maschine JAM**, with or without an MK3.
 - **Optional: a Novation Launchpad Pro MK3**, connected over USB.
 - **Optional: Maschine's libraries.** Maschine projects use samples, kits and
