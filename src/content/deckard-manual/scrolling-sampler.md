@@ -1,6 +1,6 @@
 ---
 title: Scrolling sampler
-order: 14
+order: 15
 description: Keep the recent master output in a rolling buffer, select a take, and drag it onto a sound.
 ---
 

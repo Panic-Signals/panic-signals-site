@@ -1,6 +1,6 @@
 ---
 title: DECKARD's own synths
-order: 10
+order: 11
 description: Replicant, a classic subtractive synth with a supersaw, Plaits, Mutable Instruments' macro-oscillator, and Tribe, a drum synth voice.
 ---
 
