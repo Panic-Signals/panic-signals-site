@@ -53,10 +53,21 @@ To go back to Maschine, switch off, take the stick out, and switch on.
 - **Libraries** are the ones built into the Maschine+, the expansions on the SD card, and
   those you [sync](#syncing-with-your-computer) from your computer.
 - **Native Instruments' plug-ins** that came with the Maschine+ work: Massive, FM8,
-  Kontakt, Reaktor, Phasis and Raum.
+  Kontakt, Reaktor, Phasis and Raum. Raum and Phasis run as demos here. See
+  [Effects that go silent](#effects-that-go-silent).
 - **Other plug-ins** need a Linux VST3 version. Sync them from your computer, or copy the
   `.vst3` into `Native Instruments/VST` on the SD card. VST2, Windows and Mac plug-ins
   can't be used. A plug-in's own window never opens, so you set it with the knobs.
+
+### Effects that go silent
+
+Raum and Phasis run as demos when the Maschine+ starts from the DECKARD drive, because
+their activations belong to the Maschine+'s own system. After 30 minutes they go silent,
+and so does everything that plays through them. Adding the effect again doesn't help.
+
+The screen then says **Raum demo over: restart Maschine+**. Save your project and restart
+the Maschine+ to get another 30 minutes, or take the effect out of the chain. DECKARD's own
+effects have no limit. Native Instruments' other plug-ins may have the same one.
 
 ## Wi-Fi
 
