@@ -53,21 +53,11 @@ To go back to Maschine, switch off, take the stick out, and switch on.
 - **Libraries** are the ones built into the Maschine+, the expansions on the SD card, and
   those you [sync](#syncing-with-your-computer) from your computer.
 - **Native Instruments' plug-ins** that came with the Maschine+ work: Massive, FM8,
-  Kontakt, Reaktor, Phasis and Raum. Raum and Phasis run as demos here. See
-  [Effects that go silent](#effects-that-go-silent).
+  Kontakt, Reaktor, Phasis and Raum. [Activate them](#activating-native-instruments-plug-ins) once
+  for the DECKARD drive.
 - **Other plug-ins** need a Linux VST3 version. Sync them from your computer, or copy the
   `.vst3` into `Native Instruments/VST` on the SD card. VST2, Windows and Mac plug-ins
   can't be used. A plug-in's own window never opens, so you set it with the knobs.
-
-### Effects that go silent
-
-Raum and Phasis run as demos when the Maschine+ starts from the DECKARD drive, because
-their activations belong to the Maschine+'s own system. After 30 minutes they go silent,
-and so does everything that plays through them. Adding the effect again doesn't help.
-
-The screen then says **Raum demo over: restart Maschine+**. Save your project and restart
-the Maschine+ to get another 30 minutes, or take the effect out of the chain. DECKARD's own
-effects have no limit. Native Instruments' other plug-ins may have the same one.
 
 ## Wi-Fi
 
@@ -98,6 +88,33 @@ With no Wi-Fi around, press **HOTSPOT** (display button 4). The Maschine+ makes 
 network, and the left screen shows its name and password. Join it from a computer, tablet
 or phone. Press **HOTSPOT** again to turn it off. The Maschine+ can't be on your own Wi-Fi
 at the same time.
+
+## Activating Native Instruments' plug-ins
+
+The activations on your Maschine+ belong to its own system. When it starts from the DECKARD
+drive, its plug-ins run as demos: Raum and Phasis go silent after 30 minutes, and so does
+everything that plays through them. The screen then says **Raum demo over: SETTINGS > NI
+ACCOUNT**. Activate them for the drive with your Native Instruments account:
+
+1. Connect the Maschine+ to [Wi-Fi](#wi-fi).
+2. Press <kbd>SETTINGS</kbd>, go to the **NI ACCOUNT** tab and press **SIGN IN**.
+3. Scan the QR code with your phone, or open the address shown and type the code. Sign in
+   with the account you set up the Maschine+ with, and approve the code.
+4. When the display says **All activated**, save your project and restart the Maschine+.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/maschine-plus-ni-account.png" alt="The NI ACCOUNT tab. Left: waiting for you to approve the code, the address ni.de/auth and the code ABCD-EFGH. Right: a large QR code, with Cancel on display button 8." loading="lazy" />
+  <figcaption>The code to approve on your phone.</figcaption>
+</figure>
+
+The right display then lists each product. **Another account's** means the account you signed
+in with doesn't own it. Press **SIGN OUT**, then sign in with the other one. If your browser
+signs you in to the wrong account by itself, open the address in a private window.
+
+You sign in on Native Instruments' own page, so DECKARD never sees your password. The
+licences are kept on the drive. If you write a new version to the drive, sign in again. The
+Maschine+'s own activations don't change. Libraries you sync from your computer aren't
+activated yet.
 
 ## The virtual Jam
 
