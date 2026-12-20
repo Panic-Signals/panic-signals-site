@@ -1,6 +1,6 @@
 ---
 title: Sampler Preview
-order: 13
+order: 14
 description: A sampler that finds a sample's tempo and key, keeps it in time with the song, splits it into stems and chops it into slices that each play their own way.
 maschine: ['“Sampling and sample mapping” in the Maschine 3 Software Manual']
 ---

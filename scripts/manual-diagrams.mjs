@@ -391,8 +391,41 @@ function lpSession() {
   return svg(W, H, 'Launchpad Pro MK3 Session mode in DECKARD: groups in columns, patterns in rows, scenes along the bottom', o.join(''));
 }
 
+// Mikro MK3 Grid page. The OLED is enlarged, with the controls grouped by task.
+function mikroGrid() {
+  const o = [rect(5, 5, 790, 390, { r: 18, fill: C.body })];
+  const label = (x, y, s) => text(x, y, s, { size: 14, weight: 700, fill: C.hi });
+  o.push(label(212, 37, 'SHIFT + FOLLOW  /  GRID'), label(599, 37, 'STEP DIVISIONS'));
+  // The 128 × 32 display has a divider at row 9 and two lines below it.
+  o.push(rect(32, 66, 360, 108, { r: 7, fill: C.screen }));
+  o.push(text(46, 85, 'GRID', { anchor: 'start', size: 19 }));
+  o.push(text(378, 85, 'STEP', { anchor: 'end', size: 19 }));
+  o.push(rect(45, 100, 334, 2, { r: 0, sw: 0, fill: C.text }));
+  o.push(text(48, 121, '> STEP: 1/16', { anchor: 'start', size: 21 }));
+  o.push(text(48, 150, 'STEP 1/16 [SNAP]', { anchor: 'start', size: 21 }));
+  o.push(button(50, 231, 60, 44, '◀', { size: 19 }), button(121, 231, 60, 44, '▶', { size: 19 }));
+  o.push(knob(302, 253, 45, { hi: true }), knob(302, 253, 37));
+  o.push(text(115, 320, 'Select setting', { size: 16 }), text(302, 320, 'Change value', { size: 16 }));
+  o.push(text(212, 361, 'FOLLOW closes Grid', { fill: C.dim, size: 15 }));
+
+  const pads = [
+    '1 BAR', '1/2', '1/4', '1/8', '1/16', '1/32', '1/64', '1/128',
+    '1B T', '1/2T', '1/4T', '1/8T', '1/16T', '1/32T', '1/64T', 'SNAP',
+  ];
+  pads.forEach((value, i) => {
+    const x = 430 + (i % 4) * 86;
+    const y = 66 + (3 - Math.floor(i / 4)) * 78;
+    const hi = i === 4 || i === 15;
+    o.push(rect(x, y, 78, 70, { r: 6, stroke: hi ? C.hi : C.line, fill: hi ? C.hiFill : 'none', sw: hi ? 2 : 1 }));
+    o.push(text(x + 9, y + 14, i + 1, { anchor: 'start', size: 13, fill: hi ? C.hi : C.dim }));
+    o.push(text(x + 39, y + 43, value, { size: 17, weight: 700, fill: hi ? C.hi : C.text }));
+  });
+  return svg(800, 400, 'Maschine Mikro MK3 Grid page with pad 5 set to sixteenth notes and pad 16 showing snap on', o.join(''));
+}
+
 mkdirSync(OUT, { recursive: true });
 const files = {
+  'mikro-grid.svg': mikroGrid(),
   'mk3-overview.svg': mk3Overview(),
   'mk3-lfo-page.svg': mk3Lfo(),
   'mk3-mod-matrix-page.svg': mk3ModMatrix(),

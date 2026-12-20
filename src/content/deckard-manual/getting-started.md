@@ -1,7 +1,7 @@
 ---
 title: Getting started
 order: 2
-description: Install DECKARD, open your Maschine projects, and connect an MK3, a Maschine JAM or a Launchpad Pro.
+description: Install DECKARD, open your Maschine projects, and connect an MK3, a Mikro MK3, a Maschine JAM or a Launchpad Pro.
 ---
 
 ## What you need
@@ -14,6 +14,7 @@ description: Install DECKARD, open your Maschine projects, and connect an MK3, a
   pads, buttons, knobs, lights and both screens itself, so Maschine doesn't need to be
   installed. A Maschine+ can also
   [run DECKARD by itself](/software/deckard/manual/maschine-plus), without a computer.
+- **Optional: a Maschine Mikro MK3**, connected over USB.
 - **Optional: a Maschine JAM**, with or without an MK3.
 - **Optional: a Novation Launchpad Pro MK3**, connected over USB.
 - **Optional: Maschine's libraries.** Maschine projects use samples, kits and
@@ -85,6 +86,12 @@ Projects saved by DECKARD open in Maschine 3, and Maschine projects open in DECK
 
 The MK3 then works as described in the Maschine MK3 manual, with the changes in
 [The Maschine MK3](/software/deckard/manual/maschine-mk3).
+
+## Connecting a Maschine Mikro MK3
+
+Plug the Mikro in over USB and choose your audio output in **Preferences ▸ Audio**.
+DECKARD drives the pads, lights and display directly. See
+[The Maschine Mikro MK3](/software/deckard/manual/maschine-mikro-mk3).
 
 ## Connecting a Maschine JAM
 

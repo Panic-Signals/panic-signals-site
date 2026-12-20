@@ -170,6 +170,18 @@ Three panels in the **View** menu do in the window what otherwise needs hardware
   included, and what DECKARD sends to each output. It helps when setting up MPE
   keyboards and MIDI CC routes.
 
+### Keyboard shortcuts for playback and recording
+
+In the main window, press <kbd>Space</kbd> to play or stop. To play the current
+scene or song from the beginning, press <kbd>Ctrl</kbd> + <kbd>Space</kbd>.
+
+- <kbd>Shift</kbd> + <kbd>Space</kbd> starts playback and recording together. While playing,
+  press it to turn recording on or off without stopping playback.
+- From a stop, <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Space</kbd> counts in before recording from the
+  beginning. Set the number of bars in **Preferences**. The shortcut always
+  counts in for at least one bar.
+- On the Sampling page, <kbd>Shift</kbd> + <kbd>Enter</kbd> plays or stops the selected sample.
+
 ## Session recording
 
 DECKARD can record its own master output to a WAV file, for capturing a live set or
@@ -279,6 +291,26 @@ and silence fills the gaps.
   listed.
 - **Linux with PipeWire** as the sound server, as on current Ubuntu and Fedora. Without
   it, the panel reads **PipeWire isn't running**.
+
+## Metronome
+
+The metronome in Maschine is a simple on/off click. DECKARD's metronome has more sounds and timing options.
+
+- Click the **metronome** icon in the header to turn it on or off (or press <kbd>SHIFT</kbd> + <kbd>TAP</kbd> on the controller).
+- Right-click the **metronome** icon to open its settings.
+
+<figure class="screenshot narrow">
+  <img src="/manual/screenshots/metronome-menu.png" alt="The metronome menu, showing Advanced metronome, sound choices, 8th notes, Swing, and Volume." loading="lazy" />
+  <figcaption>Right-click the metronome icon for metronome settings.</figcaption>
+</figure>
+
+- **Advanced metronome** turns the extra metronome settings on or off. When it's off, the metronome uses the standard click and the extra settings are hidden.
+- **Sound** chooses the metronome sound: **click**, **beep**, **clave**, **rimshot**, **cowbell**, **soft_tick**, or **hihat**.
+- **8th notes** adds quieter off-beat clicks between the main beats, for practising with an eighth-note feel.
+- **Swing** moves those off-beat clicks earlier or later (-100% to +100%, with 0% in the centre).
+- **Volume** sets the metronome level.
+
+The metronome follows the song's tempo and time signature. When **8th notes** is on, the off-beats stay quieter than the main beats.
 
 ## Not there yet
 
