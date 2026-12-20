@@ -75,10 +75,12 @@ screen lists the networks around.
 </figure>
 
 The Maschine+ keeps the password of every network it has joined and reconnects when it
-starts. **SEARCH** (display button 7) looks for networks again.
+starts. **SEARCH** (display button 7) looks for networks again. To leave the network you're
+on, choose it and press **DISCONNECT** (display button 8). The Maschine+ then joins none until
+you choose one or start it again.
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/maschine-plus-wifi.png" alt="The WI-FI tab. Left: Connected to Home (192.168.1.50), then the address and password of FILES, the SSH login and its password, and the paired computer Studio Mac. Right: seven networks with padlocks and signal bars, Home marked Connected. Display buttons: Passwords, SSH, Files, Hotspot, Search and Connect." loading="lazy" />
+  <img src="/manual/screenshots/maschine-plus-wifi.png" alt="The WI-FI tab. Left: Connected to Home (192.168.1.50), then the address and password of FILES, the SSH login and its password, and the paired computer Studio Mac. Right: seven networks with padlocks and signal bars, Home marked Connected. Display buttons: Passwords, SSH, Files, Hotspot, Search and Disconnect." loading="lazy" />
   <figcaption>Connected, with FILES and SSH on: the left screen has the addresses and passwords.</figcaption>
 </figure>
 
@@ -86,8 +88,10 @@ starts. **SEARCH** (display button 7) looks for networks again.
 
 With no Wi-Fi around, press **HOTSPOT** (display button 4). The Maschine+ makes its own
 network, and the left screen shows its name and password. Join it from a computer, tablet
-or phone. Press **HOTSPOT** again to turn it off. The Maschine+ can't be on your own Wi-Fi
-at the same time.
+or phone. Press **HOTSPOT** again to turn it off.
+
+The Maschine+ can't be on your own Wi-Fi at the same time. If it's on a network, it asks
+whether to disconnect from it first: press **START** (display button 8) or **CANCEL**.
 
 ## Activating Native Instruments' plug-ins
 
