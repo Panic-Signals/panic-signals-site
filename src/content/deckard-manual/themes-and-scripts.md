@@ -111,6 +111,41 @@ scripts.
 [docs/controller-api.md](https://github.com/Panic-Signals/Deckard/blob/main/docs/controller-api.md)
 in DECKARD's repository describes what a script can do.
 
+### The script workshop
+
+The script workshop is a window for writing a script and seeing what it does as you go.
+Turn on [debug mode](#debug-mode), then choose **View ▸ Script Workshop**.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/script-workshop.png" alt="The Script Workshop window in three columns. On the left, under Your Scripts, pages/control.lua is ticked and selected, above the buttons New from DECKARD's, Import with a folder menu set to pages, and Show Folder. In the middle, an editor shows pages/control.lua with Save and Revert buttons and the note 'replaces DECKARD's'; comments are grey, keywords purple, strings green and numbers orange. On the right, the MK3's two screens show the Control page, with a row of eight display buttons above them and eight knobs K1 to K8 below, then SHIFT, Jog minus, Jog plus, Jog press, Press and Save Picture. Under that a Lua line has run deckard.state().page and answered control." loading="lazy" />
+  <figcaption>The Control page's script in the editor, with the screens it draws on the right.</figcaption>
+</figure>
+
+- **Your scripts** lists the scripts in your folder. Click one to edit it. Untick one to
+  switch it off: DECKARD's own script runs in its place and your file is kept.
+- **New from DECKARD's…** copies one of DECKARD's scripts to your folder and opens it.
+- **Import…** brings in a `.lua` file, into the folder chosen in the menu beside it. It
+  never replaces a script you already have.
+- **Save**, or <kbd>Cmd</kbd> + <kbd>S</kbd> (<kbd>Ctrl</kbd> + <kbd>S</kbd> on Windows
+  and Linux) in the editor, saves the script and loads it. The screens redraw at once.
+- If the script has a mistake, the error shows under the editor and its line is marked
+  red. DECKARD keeps running the scripts as they were until you fix it.
+
+The right-hand side shows the MK3's two screens as your scripts draw them, and works
+with no controller connected:
+
+- The buttons **1** to **8** above the screens are the display buttons. Hold the mouse
+  down to hold one.
+- Drag **K1** to **K8** to turn the knobs under the screens.
+- **SHIFT** stays held until you click it again. **Jog −**, **Jog +** and **Jog press**
+  work the jog wheel.
+- **Press…** presses any other button on the MK3, by name.
+- **Save Picture…** saves both screens as a PNG.
+
+The **Lua** line at the bottom runs what you type in the loaded scripts and shows the
+answer, so you can look at a value without adding a `print`: try
+`deckard.state().page`.
+
 ## Plug-in mappings
 
 On the Control page, the MK3 draws what each knob does above it: a filter's curve over
@@ -140,3 +175,19 @@ The "Plug-in mappings" section of
 describes the file, with an example. To write one for a new plug-in,
 `plugin-probe` in DECKARD's repository lists your plug-ins and their parameters, and
 measures what a synthesizer's knobs do in hertz and milliseconds.
+
+## Debug mode
+
+Debug mode adds tools for finding out why something isn't working and for writing
+controller scripts. Turn it on with **Preferences ▸ General ▸ Debug mode**. It adds:
+
+- **View ▸ Debug Console:** a panel along the bottom of the window with DECKARD's log
+  as it is written: plug-ins loading, script errors, and each status line and error
+  DECKARD shows. **Filter** keeps the lines that contain what you type, **Pause** holds
+  the list still while you read, and **Copy** puts the lines shown on the clipboard.
+- **Show Log File:** the same log is kept in `deckard.log` in DECKARD's settings folder.
+  Send that file with a bug report.
+- **View ▸ Script Workshop:** [the script workshop](#the-script-workshop).
+- **Preferences ▸ Debug:** the console's switch, and **Features in the works**, a list
+  of features that aren't finished and can be tried early. A feature marked as needing
+  a restart changes the next time you open DECKARD.
