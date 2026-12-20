@@ -214,6 +214,8 @@ time you start at Review.
 - **Projects and your user folders** always go to the SD card.
 - **If a project changed on both sides**, neither copy is replaced. The other one is put
   beside it, with "(Maschine+)" or "(Desktop)" after its name.
+- **If a project changed on the Maschine+ while it's open on your computer**, it waits. Save and
+  close it, then sync again.
 
 <aside class="callout warning" role="note">
   <p class="callout-title">A new version erases the stick</p>
