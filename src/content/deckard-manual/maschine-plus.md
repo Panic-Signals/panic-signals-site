@@ -59,6 +59,17 @@ To go back to Maschine, switch off, take the stick out, and switch on.
   `.vst3` into `Native Instruments/VST` on the SD card. VST2, Windows and Mac plug-ins
   can't be used. A plug-in's own window never opens, so you set it with the knobs.
 
+## Saving and exporting
+
+Files go to the `Native Instruments/Maschine 3` folder on the SD card. Press <kbd>FILE</kbd>:
+
+- **SAVE** opens the Save page. Choose Project, Group or Sound with **CONTENT TYPE** (knob 1),
+  then press **SAVE** (display button 8). A group or sound is saved under its own name, in
+  `Groups` or `Sounds`. If another file has the name, a number is added.
+- **EXPORT AUDIO** exports the song to `Exports`. In the Ideas view it exports each scene.
+
+The screen says when it's done, or why it didn't work.
+
 ## Wi-Fi
 
 Press <kbd>SETTINGS</kbd>, then push the jog wheel down for the **WI-FI** tab. The right
@@ -75,7 +86,7 @@ screen lists the networks around.
 </figure>
 
 The Maschine+ keeps the password of every network it has joined and reconnects when it
-starts. **SEARCH** (display button 7) looks for networks again. To leave the network you're
+starts. If a password is wrong, or has changed, it asks for it again. **SEARCH** (display button 7) looks for networks again. To leave the network you're
 on, choose it and press **DISCONNECT** (display button 8). The Maschine+ then joins none until
 you choose one or start it again.
 
@@ -177,7 +188,8 @@ Press the two arrows in DECKARD's header, or choose **File ▸ Sync with Maschin
 </figure>
 
 With both on the same network, your Maschine+ is listed by itself. Press **Pair**, and type
-the six digits the Maschine+ shows. After that it connects on its own.
+the six digits the Maschine+ shows. After that it connects on its own. After five wrong codes
+you have to wait 15 minutes for a new one.
 
 If it isn't listed, open **Other ways to connect**. Type the address the WI-FI tab shows, or
 put the Maschine+'s SD card in your computer.
