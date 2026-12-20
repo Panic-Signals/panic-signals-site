@@ -188,7 +188,8 @@ Press the two arrows in DECKARD's header, or choose **File ▸ Sync with Maschin
 </figure>
 
 With both on the same network, your Maschine+ is listed by itself. Press **Pair**, and type
-the six digits the Maschine+ shows. After that it connects on its own. After five wrong codes
+the six digits the Maschine+ shows. After that it connects on its own, also when your router
+gives the Maschine+ a new address. After five wrong codes
 you have to wait 15 minutes for a new one.
 
 A new DECKARD on the Maschine+'s stick forgets the computers it was paired with. **Connect**
