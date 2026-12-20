@@ -127,6 +127,9 @@ Manager ▸ Windows plug-ins** shows what you have and installs what you don't.
   yabridge's last release doesn't work with it. Preferences says so beside the Wine
   version. Press **Install build tools…**, then **Build yabridge**, which takes a few
   minutes.
+- **The Maschine+'s own Linux plug-ins aren't supported on a computer.** DECKARD can only
+  activate them [on the Maschine+ itself](/software/deckard/manual/maschine-plus). On a
+  computer, use NI's Windows versions as above.
 - **If a plug-in doesn't show up,**
   [Windows plug-ins on Linux: troubleshooting](https://github.com/Panic-Signals/Deckard/blob/main/docs/windows-plugins-troubleshooting.md)
   goes through each step.
