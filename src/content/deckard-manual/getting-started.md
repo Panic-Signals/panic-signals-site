@@ -12,7 +12,8 @@ description: Install DECKARD, open your Maschine projects, and connect an MK3, a
   between **WASAPI** and your audio interface's **ASIO** driver, for lower latency.
 - **Optional: a Maschine MK3**, or a Maschine+ in controller mode. DECKARD drives its
   pads, buttons, knobs, lights and both screens itself, so Maschine doesn't need to be
-  installed.
+  installed. A Maschine+ can also
+  [run DECKARD by itself](/software/deckard/manual/maschine-plus), without a computer.
 - **Optional: a Maschine Mikro MK3**, connected over USB.
 - **Optional: a Maschine JAM**, with or without an MK3.
 - **Optional: a Novation Launchpad Pro MK3**, connected over USB.
@@ -115,7 +116,10 @@ Manager ▸ Windows plug-ins** shows what you have and installs what you don't.
    (Debian, Ubuntu, Mint, Fedora or Arch) and asks for an administrator's password.
 2. **Install yabridge:** press **Install yabridge**. It goes into your home folder.
 3. **Install your plug-ins into Wine**, by running their Windows installers with
-   `wine`. NI's plug-ins install through Native Access, run the same way.
+   `wine`. For NI's plug-ins, run Native Access the same way, sign in with your Native
+   Instruments account and install them there. Native Access also activates them. Native
+   Instruments doesn't support Linux, so this can depend on your versions of Wine and
+   Native Access.
 4. **Press Sync now**, then rescan. The plug-ins appear in DECKARD's list like any
    others. With **Sync before each rescan** on, as it is to start with, a rescan
    alone does both.
@@ -126,6 +130,9 @@ Manager ▸ Windows plug-ins** shows what you have and installs what you don't.
   yabridge's last release doesn't work with it. Preferences says so beside the Wine
   version. Press **Install build tools…**, then **Build yabridge**, which takes a few
   minutes.
+- **The Maschine+'s own Linux plug-ins aren't supported on a computer.** DECKARD can only
+  activate them [on the Maschine+ itself](/software/deckard/manual/maschine-plus). On a
+  computer, use NI's Windows versions as above.
 - **If a plug-in doesn't show up,**
   [Windows plug-ins on Linux: troubleshooting](https://github.com/Panic-Signals/Deckard/blob/main/docs/windows-plugins-troubleshooting.md)
   goes through each step.
