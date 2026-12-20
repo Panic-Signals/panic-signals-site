@@ -116,7 +116,10 @@ Manager ▸ Windows plug-ins** shows what you have and installs what you don't.
    (Debian, Ubuntu, Mint, Fedora or Arch) and asks for an administrator's password.
 2. **Install yabridge:** press **Install yabridge**. It goes into your home folder.
 3. **Install your plug-ins into Wine**, by running their Windows installers with
-   `wine`. NI's plug-ins install through Native Access, run the same way.
+   `wine`. For NI's plug-ins, run Native Access the same way, sign in with your Native
+   Instruments account and install them there. Native Access also activates them. Native
+   Instruments doesn't support Linux, so this can depend on your versions of Wine and
+   Native Access.
 4. **Press Sync now**, then rescan. The plug-ins appear in DECKARD's list like any
    others. With **Sync before each rescan** on, as it is to start with, a rescan
    alone does both.
