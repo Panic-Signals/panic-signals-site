@@ -100,7 +100,7 @@ ACCOUNT**. Activate them for the drive with your Native Instruments account:
 2. Press <kbd>SETTINGS</kbd>, go to the **NI ACCOUNT** tab and press **SIGN IN**.
 3. Scan the QR code with your phone, or open the address shown and type the code. Sign in
    with the account you set up the Maschine+ with, and approve the code.
-4. When the display says **All activated**, save your project and restart the Maschine+.
+4. When the display says **All activated**, press **RESTART**. Only DECKARD starts again, not the Maschine+, and your project comes back with its unsaved changes.
 
 <figure class="screenshot">
   <img src="/manual/screenshots/maschine-plus-ni-account.png" alt="The NI ACCOUNT tab. Left: waiting for you to approve the code, the address ni.de/auth and the code ABCD-EFGH. Right: a large QR code, with Cancel on display button 8." loading="lazy" />
