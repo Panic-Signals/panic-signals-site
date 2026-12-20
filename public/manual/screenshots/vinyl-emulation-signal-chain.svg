@@ -1,44 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="260" viewBox="0 0 980 260" role="img" aria-label="Vinyl Emulation signal chain">
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="280" viewBox="0 0 980 280" role="img" aria-label="Vinyl Emulation signal chain">
 <defs>
   <marker id="ah" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
-    <path d="M0,0 L8,4 L0,8 z" fill="#555" />
+    <path d="M0,0 L8,4 L0,8 z" fill="#FC9824" />
   </marker>
   <style>
-    .small { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; font-size:12px; fill:#666; }
+    .small { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; font-size:12px; fill: #b8b1a8; }
   </style>
 </defs>
-<rect x="0" y="0" width="980" height="260" fill="white"/>
+<rect x="0" y="0" width="980" height="280" rx="10" fill="#1f1d1b"/>
 
-<rect x="20" y="112" width="70" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="55.0" y="135.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Input</text>
-<rect x="160" y="30" width="150" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="235.0" y="53.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Age low-pass</text>
-<rect x="430" y="190" width="90" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="475.0" y="213.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Dry path</text>
-<rect x="130" y="100" width="150" height="30" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="205.0" y="120.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Hiss generator</text>
-<rect x="130" y="140" width="150" height="30" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="205.0" y="160.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Crackle events</text>
-<rect x="130" y="180" width="150" height="30" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="205.0" y="200.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Dust events</text>
-<rect x="130" y="220" width="150" height="30" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="205.0" y="240.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Rumble generator</text>
-<text x="205.0" y="278" text-anchor="middle" class="small">Surface texture generators</text>
-<rect x="340" y="150" width="90" height="36" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="385.0" y="173.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Texture sum</text>
-<rect x="470" y="100" width="90" height="36" rx="6" fill="#f3f8ff" stroke="#5a6f8a" stroke-width="1.2"/><text x="515.0" y="123.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Wet signal</text>
-<rect x="610" y="100" width="70" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="645.0" y="123.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Drive</text>
-<polygon points="740,90 768,118 740,146 712,118" fill="#fff7e6" stroke="#8a6a2f" stroke-width="1.2"/><text x="740" y="123" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Mix</text>
-<rect x="810" y="100" width="70" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="845.0" y="123.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Gain</text>
-<rect x="910" y="100" width="60" height="36" rx="6" fill="#f6f7f9" stroke="#555" stroke-width="1.2"/><text x="940.0" y="123.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#222">Output</text>
-<path d="M 90 130.0 L 120 130.0 L 120 48.0 L 160 48.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 120 130.0 L 120 115 L 130 115" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 120 115 L 120 155 L 130 155" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 120 155 L 120 195 L 130 195" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 120 195 L 120 235 L 130 235" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 280 115 L 310 115 L 310 168.0 L 340 168.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 280 155 L 310 155 L 310 168.0 L 340 168.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 280 195 L 310 195 L 310 168.0 L 340 168.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 280 235 L 310 235 L 310 168.0 L 340 168.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 430 168.0 L 450 168.0 L 450 118.0 L 470 118.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 310 48.0 L 450 48.0 L 450 118.0 L 470 118.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="560" y1="118.0" x2="610" y2="118.0" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 520 208.0 L 740 208.0 L 740 146" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="680" y1="118.0" x2="712" y2="118" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="768" y1="118" x2="810" y2="118.0" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<line x1="880" y1="118.0" x2="910" y2="118.0" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<path d="M 90 130.0 L 120 130.0 L 120 208.0 L 430 208.0" fill="none" stroke="#555" stroke-width="1.2" marker-end="url(#ah)"/>
-<text x="740" y="164" text-anchor="middle" class="small">dry/wet</text>
+<rect x="20" y="122" width="70" height="36" rx="7" fill="rgba(252,152,36,0.20)" stroke="#FC9824" stroke-width="1.5"/><text x="55.0" y="145.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Input</text>
+<rect x="170" y="34" width="150" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="245.0" y="57.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Age low-pass</text>
+<rect x="440" y="212" width="90" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="485.0" y="235.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Dry path</text>
+<rect x="140" y="104" width="150" height="30" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="215.0" y="124.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Hiss generator</text>
+<rect x="140" y="144" width="150" height="30" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="215.0" y="164.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Crackle events</text>
+<rect x="140" y="184" width="150" height="30" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="215.0" y="204.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Dust events</text>
+<rect x="140" y="224" width="150" height="30" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="215.0" y="244.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Rumble generator</text>
+<text x="215.0" y="282" text-anchor="middle" class="small">Surface texture generators</text>
+<rect x="350" y="160" width="100" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="400.0" y="183.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Texture sum</text>
+<rect x="490" y="110" width="90" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="535.0" y="133.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Wet signal</text>
+<rect x="620" y="110" width="70" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="655.0" y="133.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Drive</text>
+<polygon points="750,100 778,128 750,156 722,128" fill="rgba(252,152,36,0.20)" stroke="#FC9824" stroke-width="1.5"/><text x="750" y="133" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Mix</text>
+<rect x="820" y="110" width="70" height="36" rx="7" fill="rgba(252,152,36,0.12)" stroke="#FC9824" stroke-width="1.5"/><text x="855.0" y="133.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Gain</text>
+<rect x="920" y="110" width="50" height="36" rx="7" fill="rgba(252,152,36,0.20)" stroke="#FC9824" stroke-width="1.5"/><text x="945.0" y="133.0" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="14" fill="#f2ede8">Output</text>
+<path d="M 90 140.0 L 115 140.0" fill="none" stroke="#FC9824" stroke-width="1.5"/>
+<path d="M 115 140.0 L 115 52.0 L 170 52.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 115 140.0 L 115 119 L 140 119" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 115 119 L 115 159 L 140 159" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 115 159 L 115 199 L 140 199" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 115 199 L 115 239 L 140 239" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 115 140.0 L 115 230.0 L 440 230.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 290 119 L 320 119 L 320 178.0 L 350 178.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 290 159 L 320 159 L 320 178.0 L 350 178.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 290 199 L 320 199 L 320 178.0 L 350 178.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 290 239 L 320 239 L 320 178.0 L 350 178.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 450 178.0 L 465 178.0 L 465 128.0 L 490 128.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 320 52.0 L 465 52.0 L 465 128.0 L 490 128.0" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="580" y1="128.0" x2="620" y2="128.0" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="690" y1="128.0" x2="722" y2="128" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<path d="M 530 230.0 L 750 230.0 L 750 156" fill="none" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="778" y1="128" x2="820" y2="128.0" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<line x1="890" y1="128.0" x2="920" y2="128.0" stroke="#FC9824" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="750" y="174" text-anchor="middle" class="small">dry / wet</text>
 </svg>
