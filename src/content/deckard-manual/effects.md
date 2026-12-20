@@ -68,24 +68,10 @@ their midpoint is zero, so they read from −12 to +12 semitones or dB.
 
 The per-channel signal path is:
 
-```mermaid
-flowchart LR
-    I[Input] --> D[Dry path]
-    I --> A[Age low-pass filter]
-
-    N1[Hiss generator] --> T[Surface texture sum]
-    N2[Crackle events] --> T
-    N3[Dust events] --> T
-    N4[Rumble generator] --> T
-    T --> W[Wet signal]
-    A --> W
-
-    W --> DR[Drive soft clipping]
-    D --> MX{Mix}
-    DR --> MX
-    MX --> G[Gain: −12 to +12 dB]
-    G --> O[Output]
-```
+<figure class="screenshot">
+  <img src="/manual/screenshots/vinyl-emulation-signal-chain.svg" alt="Vinyl Emulation signal chain: input feeds a dry path and an age low-pass filter; hiss, crackle, dust and rumble generators sum into a wet texture mixed with the aged signal, then drive, dry/wet mix, gain, and output." loading="lazy" />
+  <figcaption>Per-channel signal chain.</figcaption>
+</figure>
 
 The texture generators are Hiss, Crackle, Dust and Rumble. Density controls the
 trigger rate of the transient Crackle and Dust generators, while Pitch changes the
