@@ -59,6 +59,17 @@ To go back to Maschine, switch off, take the stick out, and switch on.
   `.vst3` into `Native Instruments/VST` on the SD card. VST2, Windows and Mac plug-ins
   can't be used. A plug-in's own window never opens, so you set it with the knobs.
 
+## Saving and exporting
+
+Files go to the `Native Instruments/Maschine 3` folder on the SD card. Press <kbd>FILE</kbd>:
+
+- **SAVE** opens the Save page. Choose Project, Group or Sound with **CONTENT TYPE** (knob 1),
+  then press **SAVE** (display button 8). A group or sound is saved under its own name, in
+  `Groups` or `Sounds`. If another file has the name, a number is added.
+- **EXPORT AUDIO** exports the song to `Exports`. In the Ideas view it exports each scene.
+
+The screen says when it's done, or why it didn't work.
+
 ## Wi-Fi
 
 Press <kbd>SETTINGS</kbd>, then push the jog wheel down for the **WI-FI** tab. The right
@@ -75,10 +86,12 @@ screen lists the networks around.
 </figure>
 
 The Maschine+ keeps the password of every network it has joined and reconnects when it
-starts. **SEARCH** (display button 7) looks for networks again.
+starts. If a password is wrong, or has changed, it asks for it again. **SEARCH** (display button 7) looks for networks again. To leave the network you're
+on, choose it and press **DISCONNECT** (display button 8). The Maschine+ then joins none until
+you choose one or start it again.
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/maschine-plus-wifi.png" alt="The WI-FI tab. Left: Connected to Home (192.168.1.50), then the address and password of FILES, the SSH login and its password, and the paired computer Studio Mac. Right: seven networks with padlocks and signal bars, Home marked Connected. Display buttons: Passwords, SSH, Files, Hotspot, Search and Connect." loading="lazy" />
+  <img src="/manual/screenshots/maschine-plus-wifi.png" alt="The WI-FI tab. Left: Connected to Home (192.168.1.50), then the address and password of FILES, the SSH login and its password, and the paired computer Studio Mac. Right: seven networks with padlocks and signal bars, Home marked Connected. Display buttons: Passwords, SSH, Files, Hotspot, Search and Disconnect." loading="lazy" />
   <figcaption>Connected, with FILES and SSH on: the left screen has the addresses and passwords.</figcaption>
 </figure>
 
@@ -86,8 +99,10 @@ starts. **SEARCH** (display button 7) looks for networks again.
 
 With no Wi-Fi around, press **HOTSPOT** (display button 4). The Maschine+ makes its own
 network, and the left screen shows its name and password. Join it from a computer, tablet
-or phone. Press **HOTSPOT** again to turn it off. The Maschine+ can't be on your own Wi-Fi
-at the same time.
+or phone. Press **HOTSPOT** again to turn it off.
+
+The Maschine+ can't be on your own Wi-Fi at the same time. If it's on a network, it asks
+whether to disconnect from it first: press **START** (display button 8) or **CANCEL**.
 
 ## Activating Native Instruments' plug-ins
 
@@ -173,7 +188,13 @@ Press the two arrows in DECKARD's header, or choose **File ▸ Sync with Maschin
 </figure>
 
 With both on the same network, your Maschine+ is listed by itself. Press **Pair**, and type
-the six digits the Maschine+ shows. After that it connects on its own.
+the six digits the Maschine+ shows. After that it connects on its own, also when your router
+gives the Maschine+ a new address. After five wrong codes
+you have to wait 15 minutes for a new one.
+
+A new DECKARD on the Maschine+'s stick forgets the computers it was paired with. **Connect**
+then says so and shows **Pair** again. **Forget it**, under a Maschine+ you paired with, forgets
+it on your computer.
 
 If it isn't listed, open **Other ways to connect**. Type the address the WI-FI tab shows, or
 put the Maschine+'s SD card in your computer.
@@ -210,6 +231,8 @@ time you start at Review.
 - **Projects and your user folders** always go to the SD card.
 - **If a project changed on both sides**, neither copy is replaced. The other one is put
   beside it, with "(Maschine+)" or "(Desktop)" after its name.
+- **If a project changed on the Maschine+ while it's open on your computer**, it waits. Save and
+  close it, then sync again.
 
 <aside class="callout warning" role="note">
   <p class="callout-title">A new version erases the stick</p>
