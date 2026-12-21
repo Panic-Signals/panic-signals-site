@@ -18,9 +18,11 @@ covers what only the Maschine+ has.
 ## What you need
 
 - A **Maschine+ with system update 2.4.0** or later.
-- A **USB stick of 16 GB or more**. Everything on it is erased. Your libraries and samples
-  can go on it as well, so a larger one is worth having.
-- An **SD card** in the Maschine+, as for Maschine. Your projects are kept there.
+- A **USB stick of 16 GB or more**. Everything on it is erased, and again with each new
+  version of DECKARD.
+- An **SD card** in the Maschine+, as for Maschine. Your projects are kept there, and the
+  libraries and samples you sync, so a large one is worth having. Format it as **exFAT** or
+  **MS-DOS (FAT32)**: the Maschine+ can't read a Mac's own formats.
 - **A computer** to write the stick with.
 
 ## Making the USB stick
@@ -187,8 +189,9 @@ Press the two arrows in DECKARD's header, or choose **File ▸ Sync with Maschin
   <figcaption>Connect, the first of six steps.</figcaption>
 </figure>
 
-With both on the same network, your Maschine+ is listed by itself. Press **Pair**, and type
-the six digits the Maschine+ shows. After that it connects on its own, also when your router
+With both on the same network, your Maschine+ is listed by itself. Before you pair, turn on
+**FILES** on its WI-FI tab: until a computer is paired, the Maschine+ answers only while FILES
+is on. Then press **Pair**, and type the six digits the Maschine+ shows. After that it connects on its own, also when your router
 gives the Maschine+ a new address. After five wrong codes
 you have to wait 15 minutes for a new one.
 
@@ -218,17 +221,36 @@ put the Maschine+'s SD card in your computer.
 ### Reviewing and syncing
 
 <figure class="screenshot">
-  <img src="/manual/screenshots/sync-review.png" alt="The Review step, Ready to sync. Left: what was chosen of each kind with a Change link, a warning that projects use Deep Matter, which isn't selected, with an Add button, and the project Jam 12-18 coming back. Right: 5.3 GB, 4821 files, about 30 minutes, the room on the USB stick and SD card, and which of them new libraries go to." loading="lazy" />
+  <img src="/manual/screenshots/sync-review.png" alt="The Review step, Ready to sync. Left: what was chosen of each kind with a Change link, a warning that projects use Deep Matter, which isn't selected, with an Add button, and the project Jam 12-18 coming back. Right: 5.3 GB, 4821 files, about 30 minutes; under Where it goes, DECKARD on deckard-plus over Wi-Fi with Maschine+ SD card (recommended) chosen, Maschine+ USB stick, and SD card in this computer; the room on the USB stick and SD card, and Check again." loading="lazy" />
   <figcaption>Review says what is copied, how long it takes and where it goes.</figcaption>
 </figure>
+
+**Where it goes** has three choices:
+
+- **Maschine+ SD card**, over Wi-Fi. This is the one to use.
+- **Maschine+ USB stick**, over Wi-Fi. Libraries, samples and plug-ins go to the stick, and
+  your projects still go to the SD card. A new version of DECKARD erases the stick.
+- **SD card in this computer**: take the card out of the Maschine+ and put it in your
+  computer's card reader. If it isn't found by itself, you're asked to pick it.
+
+The room shown is from when the window connected. If you changed the Maschine+'s SD card
+since, press **Check again**.
+
+<aside class="callout warning" role="note">
+  <p class="callout-title">The first sync can take five to six hours</p>
+  <p>SD cards are slow to write to. Syncing all your Native Instruments libraries and samples the first time can take five to six hours, whether over Wi-Fi or with the card in your computer. Start it when you can leave it: after that, only what's new or changed is copied.</p>
+</aside>
 
 Press **Start sync**. Only new and changed files are copied. You can hide the window and
 keep working, or cancel: the next sync goes on from there. Your choices are kept, so next
 time you start at Review.
 
-- **Libraries, samples and plug-ins** go to the USB stick, or to the SD card if you choose it.
-  The card loads faster.
+- **Libraries, samples and plug-ins** go to the SD card, or to the USB stick if you choose it.
 - **Projects and your user folders** always go to the SD card.
+- **While files are copied**, the Maschine+ shows "Syncing with" and your computer's name in
+  place of the project's name.
+- **A project open on the Maschine+** is never replaced while it's open. Yours is put beside
+  it, with "(Desktop)" after its name, or sent at the next sync.
 - **If a project changed on both sides**, neither copy is replaced. The other one is put
   beside it, with "(Maschine+)" or "(Desktop)" after its name.
 - **If a project changed on the Maschine+ while it's open on your computer**, it waits. Save and
@@ -236,7 +258,7 @@ time you start at Review.
 
 <aside class="callout warning" role="note">
   <p class="callout-title">A new version erases the stick</p>
-  <p>Writing a new DECKARD image to the stick erases the libraries, samples, plug-ins, settings and passwords on it. Your projects are on the SD card and stay. Sync the rest again afterwards.</p>
+  <p>Writing a new DECKARD image to the stick erases the settings and passwords on it, and anything you chose to sync to the stick. What's on the SD card stays. Sync what was on the stick again afterwards.</p>
 </aside>
 
 ## Passwords and SSH
