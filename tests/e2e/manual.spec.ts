@@ -4,20 +4,37 @@ test('manual contents lists every chapter in order', async ({ page }) => {
   await page.goto('/software/deckard/manual');
   const items = page.locator('.contents li');
   await expect(items.first()).toContainText('Using this manual');
-  await expect(items).toHaveCount(15);
-  await expect(items.nth(8)).toContainText('Multi-output plug-ins');
-  await expect(items.nth(10)).toContainText('Controlling modular synths');
-  await expect(items.nth(12)).toContainText('Sampler Preview');
-  await expect(items.nth(13)).toContainText('Scrolling sampler');
-  await expect(items.nth(14)).toContainText('The tablet view');
+  await expect(items).toHaveCount(18);
+  await expect(items.nth(5)).toContainText('The Maschine JAM');
+  await expect(items.nth(6)).toContainText('The Maschine Mikro MK3');
+  await expect(items.nth(7)).toContainText('Modulation');
+  await expect(items.nth(9)).toContainText('Multi-output plug-ins');
+  await expect(items.nth(11)).toContainText("DECKARD's own effects");
+  await expect(items.nth(12)).toContainText('Controlling modular synths');
+  await expect(items.nth(14)).toContainText('Sampler Preview');
+  await expect(items.nth(15)).toContainText('Scrolling sampler');
+  await expect(items.nth(16)).toContainText('The tablet view');
+  await expect(items.nth(17)).toContainText('DECKARD on the Maschine+');
+});
+
+test('the Mikro guide opens from setup and fits a phone', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 800 });
+  await page.goto('/software/deckard/manual/getting-started');
+  await page.locator('.manual-body').getByRole('link', { name: 'The Maschine Mikro MK3' }).click();
+  await expect(page).toHaveURL(/maschine-mikro-mk3/);
+  await expect(page.locator('h1')).toContainText('7.');
+  await expect(page.locator('.pager a[rel="prev"]')).toContainText('The Maschine JAM');
+  await expect(page.locator('.pager a[rel="next"]')).toContainText('Modulation');
+  await expect(page.getByRole('heading', { name: 'Slicing a loop by ear' })).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
 });
 
 test('a chapter marks itself in the sidebar and numbers its sections', async ({ page }) => {
   await page.goto('/software/deckard/manual/modulation');
-  await expect(page.locator('h1')).toContainText('7.');
+  await expect(page.locator('h1')).toContainText('8.');
   await expect(page.locator('.manual-nav a[aria-current="page"]')).toContainText('Modulation');
-  await expect(page.locator('.manual-body')).toHaveAttribute('style', /counter-reset: chapter 7/);
-  await expect(page.locator('.manual-toc')).toContainText('7.1');
+  await expect(page.locator('.manual-body')).toHaveAttribute('style', /counter-reset: chapter 8/);
+  await expect(page.locator('.manual-toc')).toContainText('8.1');
 });
 
 test('chapters link to the previous and next chapter', async ({ page }) => {
@@ -28,7 +45,7 @@ test('chapters link to the previous and next chapter', async ({ page }) => {
 });
 
 test('diagrams and screenshots load', async ({ page }) => {
-  for (const path of ['/software/deckard/manual/maschine-mk3', '/software/deckard/manual/multi-output-plug-ins', '/software/deckard/manual/modular-synths']) {
+  for (const path of ['/software/deckard/manual/maschine-mikro-mk3', '/software/deckard/manual/maschine-mk3', '/software/deckard/manual/multi-output-plug-ins', '/software/deckard/manual/modular-synths', '/software/deckard/manual/maschine-plus']) {
     await page.goto(path);
     const imgs = page.locator('.manual-body figure img');
     const n = await imgs.count();

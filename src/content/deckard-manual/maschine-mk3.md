@@ -296,6 +296,50 @@ Press <kbd>▶</kbd> to open it and <kbd>◀</kbd> to go back.
 [Ratchets](/software/deckard/manual/differences-from-maschine#ratchets) explains what
 each setting does.
 
+## Files on the screens
+
+You can save, name and open projects without touching the computer. Press <kbd>FILE</kbd>.
+
+- **SAVE** saves the project. A new one asks for a name first: turn the jog wheel to a
+  character and press it to type it, and push it up or down for capitals, small letters,
+  digits and symbols.
+- **PROJECTS** opens the browser on your projects. Turn to one and press the jog wheel.
+- **FOLDERS** goes through the folders themselves, for a project kept anywhere else: your
+  home folder, or the SD card on a Maschine+. Press the wheel to open a folder or load a
+  project. **UP** (display button 2) goes back a folder.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/mk3-folders.png" alt="FILE, FOLDERS on both screens. Left: SD card / old songs. Right: the folders 2019 and Live sets, the second highlighted, and the projects Tape and Moog Jam 3. Display buttons: File, Up and Open." loading="lazy" />
+  <figcaption>FOLDERS, one folder down.</figcaption>
+</figure>
+
+## More on the Settings pages
+
+<kbd>SETTINGS</kbd> has a few things Maschine's doesn't:
+
+- **The theme.** On **HARDWARE**, knob 8 changes the
+  [theme](/software/deckard/manual/themes-and-scripts) of the screens, pads and groups.
+- **Names for inputs and outputs.** On **AUDIO**, press <kbd>RIGHT</kbd> to get to the routing pages.
+  Touch a channel's knob, press **NAME** (display button 8) and type, say, *Moog*. The name
+  shows wherever you choose that input or output. An empty name goes back to the original.
+- **CV outputs.** On the output routing pages, touch a knob and press **CV** (display
+  button 7) to mark that output as
+  [CV only](/software/deckard/manual/modular-synths#setting-up-the-outputs).
+- **The virtual Jam.** On **VIRTUAL JAM**, share the
+  [JAM with a tablet](/software/deckard/manual/the-tablet-view#starting-it-from-the-controller).
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/mk3-routing.png" alt="The AUDIO tab's Input Routings page. The third input is named Moog; the others keep their names, IN 1L to IN 4R. Display button 8 reads Name IN 2L." loading="lazy" />
+  <figcaption>The third input, named Moog.</figcaption>
+</figure>
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/mk3-theme.png" alt="The HARDWARE tab: knobs for pad sensitivity and scaling, LED brightness, the touch strip, display brightness, the MK3's outputs, auto-write and, on knob 8, the theme, set to Palenight." loading="lazy" />
+  <figcaption>The theme on knob 8 of HARDWARE.</figcaption>
+</figure>
+
+The info bar on the left screen also has a **CPU** meter, as DECKARD's header does.
+
 ## Macros
 
 <kbd>SHIFT</kbd> + <kbd>MACRO</kbd> opens Set Macro, as in Maschine: touch a knob to
