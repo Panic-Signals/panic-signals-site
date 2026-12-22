@@ -1,6 +1,6 @@
 ---
 title: DECKARD on the Maschine+
-order: 17
+order: 18
 description: Start a Maschine+ from a USB stick and play DECKARD on it without a computer, get it on your network, and sync it with DECKARD on your computer.
 ---
 
