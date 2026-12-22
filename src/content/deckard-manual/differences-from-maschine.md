@@ -312,6 +312,18 @@ The metronome in Maschine is a simple on/off click. DECKARD's metronome has more
 
 The metronome follows the song's tempo and time signature. When **8th notes** is on, the off-beats stay quieter than the main beats.
 
+## Linux CPU latency
+
+On Linux, **Preferences ▸ General** has a **CPU latency** setting,
+**Disable CPU deep sleep (0µs DMA latency)**. When it's on, DECKARD asks the kernel
+not to enter deep CPU sleep states while it runs, which can reduce audio dropouts and
+xruns. When it's off (or when DECKARD closes), the normal power-saving behavior comes
+back. Maschine has nothing like it.
+
+The setting needs write access to `/dev/cpu_dma_latency`. The Linux packages install a
+udev rule for this; if access is missing, the toggle is disabled and tells you what's
+needed.
+
 ## Not there yet
 
 These parts of Maschine aren't in DECKARD yet:
