@@ -313,6 +313,23 @@ You can save, name and open projects without touching the computer. Press <kbd>F
   <figcaption>FOLDERS, one folder down.</figcaption>
 </figure>
 
+## Renaming on the controller
+
+You can rename the focused pattern, scene, group or sound without the computer. Hold
+<kbd>SHIFT</kbd> and the display button that shows **RENAME**:
+
+- **A pattern:** on the Pattern page (hold or pin <kbd>PATTERN</kbd>), **button 2**.
+- **A scene:** on the Scene page (hold or pin <kbd>SCENE</kbd>), **button 2**.
+- **A group:** in Pad mode, **button 2**, as on the Maschine+.
+- **A sound:** in Pad mode, **button 5**, as on the Maschine+.
+
+The name screen opens with the current name. Type the new one the way you name a
+project in [Files on the screens](#files-on-the-screens): **SPACE** and **BACKSPACE** on
+buttons 5 and 6, and <kbd>SHIFT</kbd> + **BACKSPACE** clears the name. **SAVE**
+(button 8) renames it and **CANCEL** (button 7) leaves it as it was. You can let go of
+<kbd>PATTERN</kbd> or <kbd>SCENE</kbd> while you type. Once you're done, you're back on
+the page you came from. The rename can be undone like any other edit.
+
 ## More on the Settings pages
 
 <kbd>SETTINGS</kbd> has a few things Maschine's doesn't:
