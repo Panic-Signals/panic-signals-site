@@ -12,7 +12,7 @@ theme, so one file changes them all.
 
 Choose the screens' theme in **Preferences ▸ Hardware ▸ Hardware theme**. **Desktop
 theme** is the menu above it, and it does not change the MK3. DECKARD comes with
-eighteen. Six are drawn in full:
+nineteen. Six are drawn in full:
 
 - **Maschine:** the look of Maschine's own screens.
 - **Palenight:** lavender text and purple and cyan accents on black, so the screens
@@ -33,7 +33,8 @@ eighteen. Six are drawn in full:
 Twelve more are palettes for the screens: **Nord**, **Gruvbox**, **Dracula**,
 **Catppuccin**, **Tokyo Night**, **One Dark**, **Rosé Pine**, **Kanagawa**,
 **Everforest**, **Monokai**, **Ayu** and **GitHub Dark**. They are not offered as
-desktop themes.
+desktop themes. The last, **System**, takes its colours from your computer's desktop:
+see [Following your desktop](#following-your-desktop).
 
 <figure class="screenshot">
   <img src="/manual/screenshots/theme-maschine-lfo.png" alt="The LFO page on the MK3's screens in the Maschine theme." loading="lazy" />
@@ -48,6 +49,23 @@ desktop themes.
 <figure class="screenshot">
   <img src="/manual/screenshots/theme-deep-control.png" alt="The Control page on the MK3's screens in the Deep theme: black screens with the Master, Group and Sound buttons along the top, MASTER filled red. Under them the chain in one row, each device's name after an instrument or FX icon: Pigments, framed, then EQ, Compressor, Raum and a plus for a new one. Below, red pictures over the knobs: a filter's curve over Cutoff and Resonance, an envelope over Attack and Release, and a compressor's curve over Threshold and Ratio, with FILTER, AMP ENV and COMP above the knobs' names and values." loading="lazy" />
   <figcaption>The Control page in Deep, with pictures over the knobs.</figcaption>
+</figure>
+
+### Following your desktop
+
+On Linux, **System** gives the MK3's screens and DECKARD's window the colours of your
+desktop theme, and follows it while DECKARD runs. Change your desktop theme and the
+screens and the window change with it, within a second or two.
+
+- On Omarchy it uses the colours of the current Omarchy theme: the background, the text,
+  the accent and the selection.
+- On other desktops, such as GNOME and KDE, it follows their light or dark setting and
+  their accent colour.
+- On macOS and Windows, or a desktop that shares neither, it looks like **Maschine**.
+
+<figure class="screenshot">
+  <img src="/manual/screenshots/theme-system-mk3.png" alt="Six small views of the MK3's screens in the System theme, one for each of six Omarchy desktop themes. Ethereal is deep navy, Tokyo Night dark blue-grey, Gruvbox warm dark grey and Everforest grey-green, each with light text and the SOUND tab in the theme's accent. Rosé Pine is cream and Catppuccin Latte pale grey, both with dark text, and Catppuccin Latte's SOUND tab is bright blue." loading="lazy" />
+  <figcaption>The same screen under six Omarchy themes.</figcaption>
 </figure>
 
 ### Editing colours
@@ -94,6 +112,8 @@ and the MK3 can each have their own. The twelve palettes are for the screens onl
 - A theme changes the window's backgrounds, lines and text, in every view.
 - Groups, sounds, patterns and scenes keep the colours you gave them, in every theme.
 - **Maschine** is the ordinary dark window.
+- **System** takes the window's background and text from your desktop, as it does
+  for the screens ([Following your desktop](#following-your-desktop)).
 - A theme file you saved restyles the MK3. The window's own background and text are set on the **Desktop** tab.
 
 ## Controller scripts
