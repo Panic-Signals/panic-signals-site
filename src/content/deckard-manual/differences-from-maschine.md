@@ -292,6 +292,24 @@ and silence fills the gaps.
 - **Linux with PipeWire** as the sound server, as on current Ubuntu and Fedora. Without
   it, the panel reads **PipeWire isn't running**.
 
+## Moving and removing slices by hand
+
+On the Sampling page's **SLICE** tab, with **MODE** set to **Manual**, you can select a
+slice's line on the waveform and work on that slice alone:
+
+- Click a slice's line to select it. The line and its number light up. No slice is
+  added, even with **SLICE** on.
+- Drag a line to move its slice. It stops at the slices on either side.
+- Press <kbd>Delete</kbd> or <kbd>Backspace</kbd> to remove the selected slice. It
+  joins the slice before it.
+- With **REMOVE** on, a click on a line removes that slice.
+
+The first line is where the slices start, and stays where it is.
+
+**Edit ▸ Undo** takes back the last slice you added, moved or removed, or **DELETE
+ALL**, and **Edit ▸ Redo** makes it again. This works while the Sampling page is open,
+until the slices are cut again by another **MODE** or you load another sample.
+
 ## Metronome
 
 The metronome in Maschine is a simple on/off click. DECKARD's metronome has more sounds and timing options.
