@@ -4,7 +4,7 @@ test('manual contents lists every chapter in order', async ({ page }) => {
   await page.goto('/software/deckard/manual');
   const items = page.locator('.contents li');
   await expect(items.first()).toContainText('Using this manual');
-  await expect(items).toHaveCount(18);
+  await expect(items).toHaveCount(19);
   await expect(items.nth(5)).toContainText('The Maschine JAM');
   await expect(items.nth(6)).toContainText('The Maschine Mikro MK3');
   await expect(items.nth(7)).toContainText('Modulation');
@@ -15,6 +15,7 @@ test('manual contents lists every chapter in order', async ({ page }) => {
   await expect(items.nth(15)).toContainText('Scrolling sampler');
   await expect(items.nth(16)).toContainText('The tablet view');
   await expect(items.nth(17)).toContainText('DECKARD on the Maschine+');
+  await expect(items.nth(18)).toContainText('Native Instruments and Kontakt on Linux');
 });
 
 test('the Mikro guide opens from setup and fits a phone', async ({ page }) => {

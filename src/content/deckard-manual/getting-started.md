@@ -136,6 +136,8 @@ Manager ▸ Windows plug-ins** shows what you have and installs what you don't.
 - **If a plug-in doesn't show up,**
   [Windows plug-ins on Linux: troubleshooting](https://github.com/Panic-Signals/Deckard/blob/main/docs/windows-plugins-troubleshooting.md)
   goes through each step.
+- **For Native Access, Kontakt and NI libraries,** see
+  [Native Instruments and Kontakt on Linux](/software/deckard/manual/native-instruments-on-linux).
 
 ## Sync with other apps
 
