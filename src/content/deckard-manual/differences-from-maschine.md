@@ -292,6 +292,13 @@ and silence fills the gaps.
 - **Linux with PipeWire** as the sound server, as on current Ubuntu and Fedora. Without
   it, the panel reads **PipeWire isn't running**.
 
+## Restoring removed slices
+
+In **Sampling ▸ SLICE**, turn on **REMOVE** and click a slice to disable it. Click
+the same region again with **REMOVE** still on to restore the slice with its original
+boundaries. Neighbouring slices stay in place, and you can restore each disabled
+slice individually.
+
 ## Metronome
 
 The metronome in Maschine is a simple on/off click. DECKARD's metronome has more sounds and timing options.
