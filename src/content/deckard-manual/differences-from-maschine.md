@@ -251,6 +251,37 @@ recording survives a crash. It also stops cleanly on its own when:
 **Preferences** has a **recording folder** and a **disk-reserve** (in MB) setting for
 session recording.
 
+## Precise slice placement and ZERO-X
+
+In **Sampling ▸ SLICE**, turn on the **SLICE** tool and move the crosshair over the
+waveform. The vertical placement guide shows exactly where a click will add a cut.
+Zoom in to place a cut on an individual sample frame.
+
+Turn on **ZERO-X** to snap the guide to a nearby zero crossing. The guide shows the
+snapped position before you click. **ZERO-X** works in all six slicing modes, for
+automatically generated cuts, new cuts you place, and markers you drag. If there is
+no nearby crossing, the cut stays at the requested position.
+
+<figure class="screenshot narrow">
+  <img src="/manual/screenshots/zero-x-crosshair.png" alt="Sampling waveform with ZERO-X enabled. The crosshair is just to the right of the red placement guide, which is aligned with a zero crossing." loading="lazy" />
+  <figcaption>With ZERO-X on, the placement guide shows where the cut will snap before you click.</figcaption>
+</figure>
+
+Turning **ZERO-X** on also snaps eligible existing markers without regenerating the
+slice layout or closing removed gaps. You can undo that adjustment in one step.
+Turning **ZERO-X** off leaves your markers where they are.
+
+### Removing a slice divider
+
+With **REMOVE** enabled, click a divider between two slices to remove the boundary
+and merge the slices into one continuous slice. Clicking a slice's start divider
+joins it to the slice before it; clicking its end divider joins the following slice
+to it. The audio does not move, and the merge can be undone.
+
+Clicking inside a slice still removes that slice while preserving its disabled gap.
+Click the disabled region again to restore the removed slice and its original
+boundaries.
+
 ## Sampling from another app
 
 In **Sampling ▸ RECORD**, DECKARD has a fourth **SOURCE**, **App**, beside **Ext. Ster.**,
