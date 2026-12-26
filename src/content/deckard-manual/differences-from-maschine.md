@@ -271,6 +271,17 @@ Turning **ZERO-X** on also snaps eligible existing markers without regenerating 
 slice layout or closing removed gaps. You can undo that adjustment in one step.
 Turning **ZERO-X** off leaves your markers where they are.
 
+### Removing a slice divider
+
+With **REMOVE** enabled, click a divider between two slices to remove the boundary
+and merge the slices into one continuous slice. Clicking a slice's start divider
+joins it to the slice before it; clicking its end divider joins the following slice
+to it. The audio does not move, and the merge can be undone.
+
+Clicking inside a slice still removes that slice while preserving its disabled gap.
+Click the disabled region again to restore the removed slice and its original
+boundaries.
+
 ## Sampling from another app
 
 In **Sampling ▸ RECORD**, DECKARD has a fourth **SOURCE**, **App**, beside **Ext. Ster.**,
