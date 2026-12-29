@@ -264,7 +264,8 @@ again to hear the new start. You can release the note before using the arrows.
 The arrows use the MK3 **START** knob's sensitivity: zoom in for smaller moves,
 or hold <kbd>Shift</kbd> for one-tenth steps. Hold an arrow to keep moving the
 marker. If it shares a divider with the preceding slice, that slice's end moves
-with it. <kbd>Space</kbd> stops the preview.
+with it. Press <kbd>↑</kbd> to zoom in or <kbd>↓</kbd> to zoom out around the active
+slice’s start marker. <kbd>Space</kbd> stops the preview.
 <kbd>Z</kbd> and <kbd>X</kbd> still move the keyboard down and up an octave, so you can
 reach higher slice numbers. Keyboard cuts follow **ZERO-X** when it's on and don't snap
 to the beat grid. Leave **Manual** or the **SLICE** tab to play notes with the computer
