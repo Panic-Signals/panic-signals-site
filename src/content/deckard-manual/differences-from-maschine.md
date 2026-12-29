@@ -251,6 +251,27 @@ recording survives a crash. It also stops cleanly on its own when:
 **Preferences** has a **recording folder** and a **disk-reserve** (in MB) setting for
 session recording.
 
+## Slice a sample with the computer keyboard
+
+1. Load a sample and choose **Sampling ▸ SLICE**, then set **SLICE MODE** to **Manual**.
+2. Turn on the computer keyboard with <kbd>Ctrl</kbd> + <kbd>K</kbd> (<kbd>⌘</kbd> + <kbd>K</kbd> on Mac).
+3. At the default octave, press <kbd>A</kbd> to play from the start of the sample's play range. That start is slice 1.
+4. While the sample plays, press <kbd>W</kbd> for slice 2, <kbd>S</kbd> for slice 3, <kbd>E</kbd> for slice 4, then continue up the chromatic keyboard. Each press adds a divider at the playhead and playback carries on. Skipping ahead to a key without a slice does nothing.
+
+Press a key that already has a slice to hear it and select its start marker. The
+waveform follows the marker if it goes out of view, keeping the same zoom. Use
+<kbd>←</kbd> or <kbd>→</kbd> to move that start earlier or later, then tap the note
+again to hear the new start. You can release the note before using the arrows.
+The arrows use the MK3 **START** knob's sensitivity: zoom in for smaller moves,
+or hold <kbd>Shift</kbd> for one-tenth steps. Hold an arrow to keep moving the
+marker. If it shares a divider with the preceding slice, that slice's end moves
+with it. Press <kbd>↑</kbd> to zoom in or <kbd>↓</kbd> to zoom out around the active
+slice’s start marker. <kbd>Space</kbd> stops the preview.
+<kbd>Z</kbd> and <kbd>X</kbd> still move the keyboard down and up an octave, so you can
+reach higher slice numbers. Keyboard cuts follow **ZERO-X** when it's on and don't snap
+to the beat grid. Leave **Manual** or the **SLICE** tab to play notes with the computer
+keyboard again.
+
 ## Sampling from another app
 
 In **Sampling ▸ RECORD**, DECKARD has a fourth **SOURCE**, **App**, beside **Ext. Ster.**,
