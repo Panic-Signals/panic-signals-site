@@ -251,6 +251,19 @@ recording survives a crash. It also stops cleanly on its own when:
 **Preferences** has a **recording folder** and a **disk-reserve** (in MB) setting for
 session recording.
 
+## Slice a sample with the computer keyboard
+
+1. Load a sample and choose **Sampling ▸ SLICE**, then set **SLICE MODE** to **Manual**.
+2. Turn on the computer keyboard with <kbd>Ctrl</kbd> + <kbd>K</kbd> (<kbd>⌘</kbd> + <kbd>K</kbd> on Mac).
+3. At the default octave, press <kbd>A</kbd> to play from the start of the sample's play range. That start is slice 1.
+4. While the sample plays, press <kbd>W</kbd> for slice 2, <kbd>S</kbd> for slice 3, <kbd>E</kbd> for slice 4, then continue up the chromatic keyboard. Each press adds a divider at the playhead and playback carries on. Skipping ahead to a key without a slice does nothing.
+
+Press a key that already has a slice to hear it. <kbd>Space</kbd> stops the preview.
+<kbd>Z</kbd> and <kbd>X</kbd> still move the keyboard down and up an octave, so you can
+reach higher slice numbers. Keyboard cuts follow **ZERO-X** when it's on and don't snap
+to the beat grid. Leave **Manual** or the **SLICE** tab to play notes with the computer
+keyboard again.
+
 ## Sampling from another app
 
 In **Sampling ▸ RECORD**, DECKARD has a fourth **SOURCE**, **App**, beside **Ext. Ster.**,
