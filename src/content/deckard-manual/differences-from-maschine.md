@@ -258,7 +258,8 @@ session recording.
 3. At the default octave, press <kbd>A</kbd> to play from the start of the sample's play range. That start is slice 1.
 4. While the sample plays, press <kbd>W</kbd> for slice 2, <kbd>S</kbd> for slice 3, <kbd>E</kbd> for slice 4, then continue up the chromatic keyboard. Each press adds a divider at the playhead and playback carries on. Skipping ahead to a key without a slice does nothing.
 
-Press a key that already has a slice to hear it and select its start marker. Use
+Press a key that already has a slice to hear it and select its start marker. The
+waveform follows the marker if it goes out of view, keeping the same zoom. Use
 <kbd>←</kbd> or <kbd>→</kbd> to move that start earlier or later, then tap the note
 again to hear the new start. You can release the note before using the arrows.
 The arrows use the MK3 **START** knob's sensitivity: zoom in for smaller moves,
